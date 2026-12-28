@@ -97,8 +97,8 @@ on:
   - `npm run test`；
   - `npm run build`；
   - 确认 `dist/index.html` 非空；
-  - `actions/configure-pages@v5`；
+  - `actions/configure-pages@v6`；
   - 把 `app/dist` 上传为 Pages 制品。
-- `deploy` job：使用 `actions/deploy-pages@v4` 发布，绑定 `github-pages` 环境。
+- `deploy` job：使用 `actions/deploy-pages@v5` 发布，绑定 `github-pages` 环境。
 
 构建配置里 Vite 使用 `base: './'`，并且打成单个 HTML，所以部署在 `/<仓库名>/` 子路径下不需要改任何路径。
