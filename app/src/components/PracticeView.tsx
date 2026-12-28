@@ -79,6 +79,9 @@ export function PracticeView({
   const current = pool[index]
   const sectionMap = useMemo(() => new Map(sections.map((s) => [s.id, s])), [sections])
   const record = current ? records[current.id] : undefined
+  const scopeCount = questions.filter(
+    (q) => selectedSections.includes(q.section) && selectedTypes.includes(q.type),
+  ).length
 
   function go(delta: number) {
     setIndex((i) => Math.min(pool.length - 1, Math.max(0, i + delta)))
@@ -89,6 +92,59 @@ export function PracticeView({
     setAnswered((prev) => ({ ...prev, [current.id]: correct }))
     onRecord(current.id, correct)
   }
+
+  const modeSelect = (
+    <select value={mode} onChange={(e) => onModeChange(e.target.value as PracticeMode)}>
+      {MODE_LABELS.map((m) => (
+        <option key={m.value} value={m.value}>
+          {m.label}
+        </option>
+      ))}
+    </select>
+  )
+
+  const switches = (
+    <>
+      <label className="switch">
+        <input
+          type="checkbox"
+          checked={settings.randomOrder}
+          onChange={(e) => onSettingsChange({ randomOrder: e.target.checked })}
+        />
+        <span>随机题序</span>
+      </label>
+      <label className="switch">
+        <input
+          type="checkbox"
+          checked={settings.shuffleOptions}
+          onChange={(e) => onSettingsChange({ shuffleOptions: e.target.checked })}
+        />
+        <span>打乱选项</span>
+      </label>
+    </>
+  )
+
+  const navGrid = (
+    <div className="nav-grid">
+      {pool.map((q, i) => {
+        const state = answered[q.id]
+        const cls =
+          'nav-cell' +
+          (i === index ? ' current' : '') +
+          (state === true ? ' good' : state === false ? ' bad' : '')
+        return (
+          <button
+            key={q.id}
+            className={cls}
+            onClick={() => setIndex(i)}
+            aria-label={`第 ${i + 1} 题`}
+          >
+            {i + 1}
+          </button>
+        )
+      })}
+    </div>
+  )
 
   if (pool.length === 0) {
     return (
@@ -113,108 +169,94 @@ export function PracticeView({
   }
 
   return (
-    <div className="practice-layout">
-      <aside className="practice-side">
-        <label className="field">
-          <span>练习模式</span>
-          <select value={mode} onChange={(e) => onModeChange(e.target.value as PracticeMode)}>
-            {MODE_LABELS.map((m) => (
-              <option key={m.value} value={m.value}>
-                {m.label}
-              </option>
-            ))}
-          </select>
-        </label>
-        <label className="switch">
-          <input
-            type="checkbox"
-            checked={settings.randomOrder}
-            onChange={(e) => onSettingsChange({ randomOrder: e.target.checked })}
-          />
-          <span>随机题序</span>
-        </label>
-        <label className="switch">
-          <input
-            type="checkbox"
-            checked={settings.shuffleOptions}
-            onChange={(e) => onSettingsChange({ shuffleOptions: e.target.checked })}
-          />
-          <span>打乱选项</span>
-        </label>
-        <button className="btn block" onClick={() => setNonce((n) => n + 1)}>
-          重新抽题
-        </button>
-
-        <div className="side-info">
-          <div>
-            本轮 <strong>{pool.length}</strong> 题
-          </div>
-          <div>
-            当前范围共 <strong>{questions.filter((q) => selectedSections.includes(q.section) && selectedTypes.includes(q.type)).length}</strong> 题
-          </div>
+    <>
+      <div className="mobile-practice-bar">
+        <div className="mobile-mode-row">
+          <label className="mobile-mode-select">
+            <span className="sr-only">练习模式</span>
+            {modeSelect}
+          </label>
+          <button className="btn primary small-btn" onClick={() => setNonce((n) => n + 1)}>
+            重新抽题
+          </button>
         </div>
-
-        <details className="navigator">
-          <summary>题号面板</summary>
-          <div className="nav-grid">
-            {pool.map((q, i) => {
-              const state = answered[q.id]
-              const cls =
-                'nav-cell' +
-                (i === index ? ' current' : '') +
-                (state === true ? ' good' : state === false ? ' bad' : '')
-              return (
-                <button
-                  key={q.id}
-                  className={cls}
-                  onClick={() => setIndex(i)}
-                  aria-label={`第 ${i + 1} 题`}
-                >
-                  {i + 1}
-                </button>
-              )
-            })}
+        <details className="mobile-settings">
+          <summary>设置与题号 · 本轮 {pool.length} 题</summary>
+          <div className="mobile-settings-body">
+            <div className="mobile-switch-row">{switches}</div>
+            <div className="side-info">
+              <span>本轮 {pool.length} 题</span>
+              <span>当前范围共 {scopeCount} 题</span>
+            </div>
+            {navGrid}
           </div>
         </details>
-      </aside>
+      </div>
 
-      <main className="practice-main">
-        <div className="progress-row">
-          <span>
-            第 <strong>{index + 1}</strong> / {pool.length} 题
-          </span>
-          <div className="progress-track">
-            <div
-              className="progress-fill"
-              style={{ width: `${((index + 1) / pool.length) * 100}%` }}
-            />
+      <div className="practice-layout">
+        <aside className="practice-side">
+          <label className="field">
+            <span>练习模式</span>
+            {modeSelect}
+          </label>
+          {switches}
+          <button className="btn block" onClick={() => setNonce((n) => n + 1)}>
+            重新抽题
+          </button>
+
+          <div className="side-info">
+            <div>
+              本轮 <strong>{pool.length}</strong> 题
+            </div>
+            <div>
+              当前范围共 <strong>{scopeCount}</strong> 题
+            </div>
           </div>
-          {record?.seen && <span className="seen-tag">已做过</span>}
-        </div>
 
-        {current && (
-          <QuestionCard
-            key={current.id}
-            question={current}
-            section={sectionMap.get(current.section)}
-            record={record}
-            draft={drafts[current.id] ?? ''}
-            shuffleOptions={settings.shuffleOptions}
-            onDraft={(value) => onDraft(current.id, value)}
-            onJudged={handleJudged}
-            onToggleFavorite={() => onToggleFavorite(current.id)}
-          />
-        )}
+          <details className="navigator">
+            <summary>题号面板</summary>
+            {navGrid}
+          </details>
+        </aside>
 
-        <div className="pager">
-          <button className="btn" onClick={() => go(-1)} disabled={index === 0}>
-            ← 上一题
-          </button>
-          <button className="btn primary" onClick={() => go(1)} disabled={index >= pool.length - 1}>
-            下一题 →
-          </button>
-        </div>
-      </main>
-    </div>
+        <main className="practice-main">
+          <div className="progress-row">
+            <span>
+              第 <strong>{index + 1}</strong> / {pool.length} 题
+            </span>
+            <div className="progress-track">
+              <div
+                className="progress-fill"
+                style={{ width: `${((index + 1) / pool.length) * 100}%` }}
+              />
+            </div>
+            {record?.seen && <span className="seen-tag">已做过</span>}
+          </div>
+
+          {current && (
+            <QuestionCard
+              key={current.id}
+              question={current}
+              section={sectionMap.get(current.section)}
+              record={record}
+              draft={drafts[current.id] ?? ''}
+              shuffleOptions={settings.shuffleOptions}
+              onDraft={(value) => onDraft(current.id, value)}
+              onJudged={handleJudged}
+              onToggleFavorite={() => onToggleFavorite(current.id)}
+            />
+          )}
+
+          <div className="pager">
+            <button className="btn" onClick={() => go(-1)} disabled={index === 0}>
+              ← 上一题
+            </button>
+            <button className="btn primary" onClick={() => go(1)} disabled={index >= pool.length - 1}>
+              下一题 →
+            </button>
+          </div>
+        </main>
+      </div>
+    </>
   )
 }

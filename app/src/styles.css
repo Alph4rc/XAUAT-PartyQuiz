@@ -1175,3 +1175,406 @@ h3 {
     padding: 12px;
   }
 }
+
+/* ---------- mobile refinements ---------- */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.filter-body {
+  display: grid;
+  gap: 10px;
+}
+
+.filter-mobile-toggle {
+  display: none;
+}
+
+.mobile-practice-bar {
+  display: none;
+}
+
+.blank-marker {
+  display: inline-block;
+  min-width: 2em;
+  text-align: center;
+  color: var(--red);
+  font-weight: 700;
+  border-bottom: 2px solid var(--red);
+  margin: 0 2px;
+  line-height: 1.5;
+}
+
+.blank-marker.is-correct {
+  color: var(--green);
+  border-color: var(--green);
+}
+
+.blank-marker.is-wrong {
+  color: var(--bad);
+  border-color: var(--bad);
+}
+
+.fill-inputs {
+  display: grid;
+  gap: 8px;
+  margin-top: 2px;
+}
+
+.fill-input-row {
+  display: grid;
+  grid-template-columns: 4.2em minmax(0, 1fr);
+  align-items: center;
+  gap: 10px;
+}
+
+.fill-input-label {
+  font-size: 13px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.fill-inputs .blank-input {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 9px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  background: #fff;
+  text-align: left;
+  font-family: var(--font);
+  font-size: 16px;
+}
+
+.fill-inputs .blank-input:focus {
+  outline: 2px solid rgba(158, 42, 43, 0.22);
+  border-color: var(--red);
+  box-shadow: none;
+}
+
+.fill-inputs .blank-input.is-correct {
+  border-color: #8ebc9f;
+  background: var(--green-soft);
+}
+
+.fill-inputs .blank-input.is-wrong {
+  border-color: #dba7a3;
+  background: var(--bad-soft);
+}
+
+@media (max-width: 900px) {
+  .practice-side {
+    display: none;
+  }
+
+  .mobile-practice-bar {
+    display: grid;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+
+  .mobile-mode-row {
+    display: flex;
+    gap: 8px;
+  }
+
+  .mobile-mode-select {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .mobile-mode-select select {
+    width: 100%;
+    border: 1px solid var(--line-strong);
+    border-radius: 10px;
+    padding: 9px 11px;
+    background: #fff;
+    font-size: 14px;
+  }
+
+  .btn.small-btn {
+    padding: 8px 12px;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+
+  .mobile-settings {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 0 12px;
+  }
+
+  .mobile-settings summary {
+    padding: 9px 0;
+    cursor: pointer;
+    font-size: 13px;
+    color: var(--muted);
+    font-weight: 600;
+  }
+
+  .mobile-settings-body {
+    display: grid;
+    gap: 10px;
+    padding: 4px 0 12px;
+    border-top: 1px dashed var(--line);
+  }
+
+  .mobile-switch-row {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+  }
+
+  .mobile-settings-body .side-info {
+    border-top: 0;
+    padding-top: 0;
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+
+  .mobile-settings-body .nav-grid {
+    grid-template-columns: repeat(8, 1fr);
+    max-height: 180px;
+  }
+
+  .pager {
+    position: sticky;
+    bottom: 0;
+    z-index: 6;
+    padding: 10px 0 8px;
+    margin-top: 10px;
+    background: linear-gradient(180deg, rgba(250, 247, 242, 0), rgba(250, 247, 242, 0.96) 25%);
+  }
+
+  .pager .btn {
+    flex: 1;
+    padding: 10px 12px;
+  }
+}
+
+@media (max-width: 720px) {
+  .filter-panel {
+    display: block;
+    padding: 0;
+    margin-bottom: 12px;
+    overflow: hidden;
+  }
+
+  .filter-mobile-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    width: 100%;
+    border: 0;
+    background: #fff;
+    padding: 11px 14px;
+    font-size: 13px;
+    color: #5b5149;
+    text-align: left;
+  }
+
+  .filter-summary strong {
+    color: var(--red);
+  }
+
+  .filter-toggle-text {
+    color: var(--red);
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  .filter-body {
+    display: none;
+    padding: 2px 12px 12px;
+    border-top: 1px dashed var(--line);
+    gap: 10px;
+  }
+
+  .filter-panel.mobile-open .filter-body {
+    display: grid;
+  }
+
+  .filter-row {
+    gap: 6px;
+  }
+
+  .filter-heading {
+    min-width: 100%;
+    padding-top: 0;
+  }
+
+  .section-checks {
+    gap: 6px;
+  }
+
+  .section-check {
+    padding: 5px 8px;
+    font-size: 13px;
+    gap: 5px;
+  }
+
+  .type-chips {
+    gap: 6px;
+  }
+
+  .type-chip {
+    padding: 4px 9px;
+    font-size: 12px;
+  }
+
+  .header-inner {
+    padding: 8px 12px 0;
+    gap: 4px;
+  }
+
+  .brand {
+    gap: 9px;
+    padding-bottom: 6px;
+  }
+
+  .brand-mark {
+    width: 34px;
+    height: 34px;
+    font-size: 19px;
+    border-radius: 8px;
+  }
+
+  .brand h1 {
+    font-size: 17px;
+    letter-spacing: 0.2px;
+  }
+
+  .brand p {
+    font-size: 11px;
+    margin-top: 0;
+  }
+
+  .tabs {
+    width: 100%;
+    gap: 2px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .tab {
+    flex: 1 0 auto;
+    padding: 8px 10px;
+    font-size: 13px;
+    text-align: center;
+  }
+
+  .container {
+    padding: 10px 10px 20px;
+  }
+
+  .question-card {
+    padding: 14px;
+    border-radius: 12px;
+  }
+
+  .question-meta {
+    gap: 6px;
+    margin-bottom: 10px;
+  }
+
+  .source-label {
+    display: none;
+  }
+
+  .favorite-btn {
+    padding: 2px 8px;
+    font-size: 11px;
+  }
+
+  .question-stem,
+  .fill-stem {
+    font-size: 16.5px;
+    line-height: 1.8;
+  }
+
+  .question-stem {
+    margin-bottom: 14px;
+  }
+
+  .option {
+    padding: 10px;
+    gap: 8px;
+  }
+
+  .option-text {
+    font-size: 14.5px;
+  }
+
+  .answer-textarea {
+    font-size: 15px;
+    padding: 10px 11px;
+  }
+
+  .reference-answer {
+    font-size: 14.5px;
+  }
+
+  .progress-row {
+    font-size: 13px;
+    gap: 8px;
+  }
+
+  .wrong-header {
+    gap: 8px;
+  }
+
+  .wrong-header .btn {
+    width: 100%;
+  }
+
+  .wrong-stem {
+    font-size: 14.5px;
+  }
+
+  .knowledge-toolbar {
+    gap: 8px;
+  }
+
+  .knowledge-card {
+    padding: 0 12px;
+  }
+
+  .knowledge-content {
+    font-size: 14.5px;
+    line-height: 1.8;
+  }
+
+  .about-view {
+    padding: 16px;
+  }
+
+  .stats-view {
+    overflow-x: auto;
+  }
+
+  .app-footer {
+    display: none;
+  }
+
+  .fill-input-row {
+    grid-template-columns: 3.6em minmax(0, 1fr);
+    gap: 8px;
+  }
+}

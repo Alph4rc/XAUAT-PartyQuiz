@@ -31,29 +31,50 @@ export function FillQuestion({ question, onJudged }: Props) {
           <span key={i}>
             {segment}
             {i < question.blanks.length && (
-              <input
+              <span
                 className={
-                  'blank-input' +
+                  'blank-marker' +
                   (submitted
                     ? normalizeText(values[i]) === normalizeText(question.blanks[i][0])
                       ? ' is-correct'
                       : ' is-wrong'
                     : '')
                 }
-                value={values[i] ?? ''}
-                disabled={submitted}
-                aria-label={`第 ${i + 1} 空`}
-                onChange={(e) => {
-                  const next = [...values]
-                  next[i] = e.target.value
-                  setValues(next)
-                }}
-                onKeyDown={(e) => {
-                  if (e.key === 'Enter' && !submitted) submit()
-                }}
-              />
+              >
+                （{i + 1}）
+              </span>
             )}
           </span>
+        ))}
+      </div>
+
+      <div className="fill-inputs">
+        {question.blanks.map((accepted, i) => (
+          <label key={i} className="fill-input-row">
+            <span className="fill-input-label">第 {i + 1} 空</span>
+            <input
+              className={
+                'blank-input' +
+                (submitted
+                  ? normalizeText(values[i]) === normalizeText(accepted[0])
+                    ? ' is-correct'
+                    : ' is-wrong'
+                  : '')
+              }
+              value={values[i] ?? ''}
+              disabled={submitted}
+              placeholder="填写答案"
+              aria-label={`第 ${i + 1} 空`}
+              onChange={(e) => {
+                const next = [...values]
+                next[i] = e.target.value
+                setValues(next)
+              }}
+              onKeyDown={(e) => {
+                if (e.key === 'Enter' && !submitted) submit()
+              }}
+            />
+          </label>
         ))}
       </div>
 
