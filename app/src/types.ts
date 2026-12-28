@@ -17,6 +17,14 @@ export interface Section {
   questionCount: number
 }
 
+export interface LectureInfo {
+  number: string
+  topic: string
+  teacher: string
+  position: string
+  note: string
+}
+
 export interface KnowledgeCard {
   id: string
   section: SectionId
@@ -24,6 +32,7 @@ export interface KnowledgeCard {
   tags: string[]
   content: string
   examTips: string
+  lecture: LectureInfo | null
 }
 
 export interface Option {

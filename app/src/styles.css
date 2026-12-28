@@ -1863,3 +1863,93 @@ h3 {
     font-size: 12.5px;
   }
 }
+
+/* ---------- lecture metadata on knowledge cards ---------- */
+.knowledge-heading {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.knowledge-heading .knowledge-title {
+  flex: none;
+}
+
+.lecture-line {
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.lecture-meta {
+  background: #faf5ef;
+  border-left: 3px solid var(--red);
+  border-radius: 0 8px 8px 0;
+  padding: 8px 11px;
+  margin-bottom: 10px;
+  font-family: var(--sans);
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: #5b5149;
+  display: grid;
+  gap: 3px;
+}
+
+.lecture-series {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--red-dark);
+}
+
+.lecture-topic {
+  font-family: var(--font);
+  font-size: 14px;
+  font-weight: 600;
+  color: #3a312b;
+}
+
+.lecture-number {
+  color: var(--red);
+  margin-right: 3px;
+}
+
+.lecture-teacher strong {
+  color: var(--red-dark);
+}
+
+.lecture-meta-none {
+  color: var(--muted);
+  font-size: 11.5px;
+  border-left-color: var(--line-strong);
+}
+
+@media (max-width: 720px) {
+  .lecture-line {
+    font-size: 10px;
+  }
+
+  .lecture-meta {
+    font-size: 11.5px;
+    line-height: 1.55;
+    padding: 7px 9px;
+    margin-bottom: 8px;
+  }
+
+  .lecture-series {
+    font-size: 10.5px;
+  }
+
+  .lecture-topic {
+    font-size: 13px;
+  }
+
+  .lecture-meta-none {
+    font-size: 10.5px;
+  }
+}

@@ -99,7 +99,7 @@ XAUAT-PartyQuiz/
 
 `sections.json`：`id`、`name`、`short`、`color`、`questionCount`。
 
-`knowledge.json`：`id`、`section`、`title`、`tags`、`content`（Markdown）、`examTips`。
+`knowledge.json`：`id`、`section`、`title`、`tags`、`content`（Markdown）、`examTips`、`lecture`（对应党课的讲次、主题、主讲人、职位；团章补充卡片为 `null`）。
 
 `questions.json` 公共字段：`id`、`section`、`type`、`stem`、`explanation`、`source`、`difficulty`。
 
@@ -134,3 +134,4 @@ npm --prefix app run build
 - 题库不是官方答案。如与老师课件、现行党章团章有出入，以官方材料为准。
 - PKU 的 `pkuccpexamquiz1` 目录只有前端代码，没有题库和知识点数据，只作为界面参考，没有从中取题。
 - 更详细的来源、筛选规则和取舍见 `docs/题库来源与筛选说明.md`。
+- 各节党课主讲人的核对过程、更正说明和来源链接见 `docs/党课主讲核对.md`。

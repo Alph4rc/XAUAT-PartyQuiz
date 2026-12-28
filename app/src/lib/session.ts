@@ -28,11 +28,16 @@ export function filterKnowledge(
   return cards.filter((card) => {
     if (!sectionSet.has(card.section)) return false
     if (!q) return true
-    return (
+    if (
       card.title.toLowerCase().includes(q) ||
       card.content.toLowerCase().includes(q) ||
       card.tags.some((tag) => tag.toLowerCase().includes(q))
-    )
+    ) {
+      return true
+    }
+    if (!card.lecture) return false
+    return [card.lecture.number, card.lecture.topic, card.lecture.teacher, card.lecture.position, card.lecture.note]
+      .some((value) => value.toLowerCase().includes(q))
   })
 }
 
