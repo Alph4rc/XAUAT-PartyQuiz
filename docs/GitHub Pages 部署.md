@@ -5,14 +5,14 @@
 ## 一、创建 GitHub 仓库
 
 1. 登录 GitHub，点右上角 **+ → New repository**。
-2. 填写仓库名，例如 `dangke-study`。
+2. 填写仓库名，例如 `XAUAT-PartyQuiz`。
 3. 选择 **Public**（免费账号的 GitHub Pages 通常要求公开仓库）。
 4. **不要**勾选 “Add a README file”、“Add .gitignore”、“Choose a license”，保持空仓库。
 5. 点 **Create repository**。
 
 ## 二、推送本地仓库
 
-在 `dangke-study` 目录下执行（把 `<用户名>`、`<仓库名>` 换成自己的）：
+在 `XAUAT-PartyQuiz` 目录下执行（把 `<用户名>`、`<仓库名>` 换成自己的）：
 
 ```bash
 git remote add origin https://github.com/<用户名>/<仓库名>.git

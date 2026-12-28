@@ -1,4 +1,4 @@
-# 党课复习：五大板块刷题网页 + 打印讲义
+# XAUAT-PartyQuiz：党课五大板块刷题网页 + 打印讲义
 
 按考纲五个板块整理的党课结业考试复习材料：
 
@@ -59,7 +59,7 @@ npm run build      # 打包单文件到 app/dist/index.html
 ## 目录结构
 
 ```
-dangke-study/
+XAUAT-PartyQuiz/
   README.md
   .gitignore
   app/                         Vite + React + TypeScript 前端

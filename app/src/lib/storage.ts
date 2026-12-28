@@ -1,6 +1,6 @@
 import type { QuestionRecord, QuestionType, SectionId, StoreData } from '../types'
 
-export const STORAGE_KEY = 'dangke-study-v1'
+export const STORAGE_KEY = 'xauat-partyquiz-v1'
 
 export interface MinimalStorage {
   getItem(key: string): string | null

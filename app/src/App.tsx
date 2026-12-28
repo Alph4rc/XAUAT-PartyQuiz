@@ -134,8 +134,8 @@ export default function App() {
           <div className="brand">
             <span className="brand-mark">党</span>
             <div>
-              <h1>党课刷题</h1>
-              <p>考纲五大板块 · 本地离线题库</p>
+              <h1>XAUAT-PartyQuiz</h1>
+              <p>党课刷题 · 考纲五大板块</p>
             </div>
           </div>
           <nav className="tabs" aria-label="主导航">
