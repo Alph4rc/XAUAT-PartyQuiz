@@ -1,0 +1,37 @@
+[
+  {
+    "id": "party-constitution",
+    "name": "党章",
+    "short": "党章",
+    "color": "#9E2A2B",
+    "questionCount": 58
+  },
+  {
+    "id": "party-history",
+    "name": "党史",
+    "short": "党史",
+    "color": "#B4532A",
+    "questionCount": 40
+  },
+  {
+    "id": "league-basics",
+    "name": "党团基础知识",
+    "short": "党团",
+    "color": "#2E6B5E",
+    "questionCount": 24
+  },
+  {
+    "id": "long-march",
+    "name": "长征精神",
+    "short": "长征",
+    "color": "#7A1F1F",
+    "questionCount": 25
+  },
+  {
+    "id": "plenum",
+    "name": "二十届五中全会相关时政",
+    "short": "五中全会",
+    "color": "#1F4E79",
+    "questionCount": 23
+  }
+]

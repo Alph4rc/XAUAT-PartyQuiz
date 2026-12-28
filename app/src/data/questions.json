@@ -1,0 +1,4151 @@
+[
+  {
+    "id": "dangzhang-single-001",
+    "section": "party-constitution",
+    "type": "single",
+    "stem": "新时代党员必须践行______的党的根本宗旨",
+    "options": [
+      {
+        "key": "A",
+        "text": "以人为本"
+      },
+      {
+        "key": "B",
+        "text": "不断解放和发展社会生产力"
+      },
+      {
+        "key": "C",
+        "text": "全心全意为人民服务"
+      },
+      {
+        "key": "D",
+        "text": "实现共产主义"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 1
+  },
+  {
+    "id": "dangzhang-single-002",
+    "section": "party-constitution",
+    "type": "single",
+    "stem": "党能否得到最广大人民群众的信任和拥护的根本条件是______。",
+    "options": [
+      {
+        "key": "A",
+        "text": "党的宗旨"
+      },
+      {
+        "key": "B",
+        "text": "党的指导思想"
+      },
+      {
+        "key": "C",
+        "text": "党的先进性"
+      },
+      {
+        "key": "D",
+        "text": "党的奋斗目标"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 1
+  },
+  {
+    "id": "dangzhang-single-003",
+    "section": "party-constitution",
+    "type": "single",
+    "stem": "我们党的最大政治优势是______。",
+    "options": [
+      {
+        "key": "A",
+        "text": "民主集中制"
+      },
+      {
+        "key": "B",
+        "text": "密切联系群众"
+      },
+      {
+        "key": "C",
+        "text": "一切从实际出发"
+      },
+      {
+        "key": "D",
+        "text": "理论联系实际"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 1
+  },
+  {
+    "id": "dangzhang-single-004",
+    "section": "party-constitution",
+    "type": "single",
+    "stem": "中国共产党是马克思列宁主义和中国______相结合的产物。",
+    "options": [
+      {
+        "key": "A",
+        "text": "工人运动"
+      },
+      {
+        "key": "B",
+        "text": "农民运动"
+      },
+      {
+        "key": "C",
+        "text": "知识分子运动"
+      },
+      {
+        "key": "D",
+        "text": "无产阶级革命"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 1
+  },
+  {
+    "id": "dangzhang-single-005",
+    "section": "party-constitution",
+    "type": "single",
+    "stem": "______是我们党的立党之本、执政之基、力量之源。",
+    "options": [
+      {
+        "key": "A",
+        "text": "毛泽东思想"
+      },
+      {
+        "key": "B",
+        "text": "邓小平理论"
+      },
+      {
+        "key": "C",
+        "text": "“三个代表”重要思想"
+      },
+      {
+        "key": "D",
+        "text": "科学发展观"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 1
+  },
+  {
+    "id": "dangzhang-single-006",
+    "section": "party-constitution",
+    "type": "single",
+    "stem": "“三个代表”重要思想的本质是______。",
+    "options": [
+      {
+        "key": "A",
+        "text": "立党为公、执政为民"
+      },
+      {
+        "key": "B",
+        "text": "坚持与时俱进"
+      },
+      {
+        "key": "C",
+        "text": "保持党的先进性"
+      },
+      {
+        "key": "D",
+        "text": "坚持党的纯洁性"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 1
+  },
+  {
+    "id": "dangzhang-single-007",
+    "section": "party-constitution",
+    "type": "single",
+    "stem": "______是最根本的党内法规，是管党治党的总规矩。",
+    "options": [
+      {
+        "key": "A",
+        "text": "《中国共产党章程》"
+      },
+      {
+        "key": "B",
+        "text": "《中国共产党廉洁自律准则》"
+      },
+      {
+        "key": "C",
+        "text": "《中国共产党问责条例》"
+      },
+      {
+        "key": "D",
+        "text": "《中国共产党纪律处分条例》"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 1
+  },
+  {
+    "id": "dangzhang-single-008",
+    "section": "party-constitution",
+    "type": "single",
+    "stem": "党的根本组织原则是______。",
+    "options": [
+      {
+        "key": "A",
+        "text": "民主集中制"
+      },
+      {
+        "key": "B",
+        "text": "密切联系群众"
+      },
+      {
+        "key": "C",
+        "text": "一切从实际出发"
+      },
+      {
+        "key": "D",
+        "text": "理论联系实际"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 1
+  },
+  {
+    "id": "dangzhang-single-009",
+    "section": "party-constitution",
+    "type": "single",
+    "stem": "党的民主集中制的“四个服从”是指：党员个人服从党的组织；少数服从多数；______；全党各级组织和全体党员服从党的全国代表大会和中央委员会。",
+    "options": [
+      {
+        "key": "A",
+        "text": "党员服从干部"
+      },
+      {
+        "key": "B",
+        "text": "委员会服从代表大会"
+      },
+      {
+        "key": "C",
+        "text": "下级组织服从上级组织"
+      },
+      {
+        "key": "D",
+        "text": "地方各级委员会服从中央委员会"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 1
+  },
+  {
+    "id": "dangzhang-single-010",
+    "section": "party-constitution",
+    "type": "single",
+    "stem": "党员如果没有正当理由，连续______不参加党的组织生活，或不交纳党费，或不做党所分配的工作，就被认为是自行脱党。",
+    "options": [
+      {
+        "key": "A",
+        "text": "4个月"
+      },
+      {
+        "key": "B",
+        "text": "6个月"
+      },
+      {
+        "key": "C",
+        "text": "8个月"
+      },
+      {
+        "key": "D",
+        "text": "12个月"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 1
+  },
+  {
+    "id": "dangzhang-single-011",
+    "section": "party-constitution",
+    "type": "single",
+    "stem": "留党察看处分最长不超过______。",
+    "options": [
+      {
+        "key": "A",
+        "text": "半年"
+      },
+      {
+        "key": "B",
+        "text": "一年"
+      },
+      {
+        "key": "C",
+        "text": "一年半"
+      },
+      {
+        "key": "D",
+        "text": "两年"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 1
+  },
+  {
+    "id": "dangzhang-single-012",
+    "section": "party-constitution",
+    "type": "single",
+    "stem": "二十大党章规定中国共产党员享有______项权利。",
+    "options": [
+      {
+        "key": "A",
+        "text": "六项"
+      },
+      {
+        "key": "B",
+        "text": "七项"
+      },
+      {
+        "key": "C",
+        "text": "八项"
+      },
+      {
+        "key": "D",
+        "text": "九项"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 1
+  },
+  {
+    "id": "dangzhang-single-013",
+    "section": "party-constitution",
+    "type": "single",
+    "stem": "二十大党章规定中国共产党员享有______项义务。",
+    "options": [
+      {
+        "key": "A",
+        "text": "六项"
+      },
+      {
+        "key": "B",
+        "text": "七项"
+      },
+      {
+        "key": "C",
+        "text": "八项"
+      },
+      {
+        "key": "D",
+        "text": "九项"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 1
+  },
+  {
+    "id": "dangzhang-single-014",
+    "section": "party-constitution",
+    "type": "single",
+    "stem": "参加党的有关会议，阅读党的有关文件，接受党的教育和培训属于党员的______。",
+    "options": [
+      {
+        "key": "A",
+        "text": "权利"
+      },
+      {
+        "key": "B",
+        "text": "权力"
+      },
+      {
+        "key": "C",
+        "text": "义务"
+      },
+      {
+        "key": "D",
+        "text": "责任"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 1
+  },
+  {
+    "id": "dangzhang-single-015",
+    "section": "party-constitution",
+    "type": "single",
+    "stem": "年满______岁的中国工人、农民、军人、知识分子和其他社会阶层的先进分子，承认党的纲领和章程，愿意参加党的一个组织并在其中积极工作、执行党的决议和按期交纳党费的，可以申请加入中国共产党。",
+    "options": [
+      {
+        "key": "A",
+        "text": "16"
+      },
+      {
+        "key": "B",
+        "text": "18"
+      },
+      {
+        "key": "C",
+        "text": "20"
+      },
+      {
+        "key": "D",
+        "text": "24"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 1
+  },
+  {
+    "id": "dangzhang-single-016",
+    "section": "party-constitution",
+    "type": "single",
+    "stem": "入党誓词如下：我志愿加入中国共产党，拥护党的纲领，遵守党的章程，履行党员义务，______，严守党的纪律，保守党的秘密，对党忠诚，积极工作，为共产主义奋斗终身，随时准备为党和人民牺牲一切，永不叛党。",
+    "options": [
+      {
+        "key": "A",
+        "text": "执行党的决定"
+      },
+      {
+        "key": "B",
+        "text": "执行党的路线"
+      },
+      {
+        "key": "C",
+        "text": "执行党的政策"
+      },
+      {
+        "key": "D",
+        "text": "执行党的任务"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 1
+  },
+  {
+    "id": "dangzhang-single-017",
+    "section": "party-constitution",
+    "type": "single",
+    "stem": "申请入党的人，要填写入党志愿书，要有______正式党员作介绍人，要经过支部大会通过和上级党组织批准，才能成为正式党员。",
+    "options": [
+      {
+        "key": "A",
+        "text": "一名"
+      },
+      {
+        "key": "B",
+        "text": "两名"
+      },
+      {
+        "key": "C",
+        "text": "三名"
+      },
+      {
+        "key": "D",
+        "text": "四名"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 1
+  },
+  {
+    "id": "dangzhang-single-018",
+    "section": "party-constitution",
+    "type": "single",
+    "stem": "党员的党龄，从______之日算起。",
+    "options": [
+      {
+        "key": "A",
+        "text": "递交入党申请书"
+      },
+      {
+        "key": "B",
+        "text": "递交入党志愿书"
+      },
+      {
+        "key": "C",
+        "text": "支部大会通过其为预备党员"
+      },
+      {
+        "key": "D",
+        "text": "预备期满转为正式党员"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 1
+  },
+  {
+    "id": "dangzhang-single-019",
+    "section": "party-constitution",
+    "type": "single",
+    "stem": "党员如果没有正当理由，连续（ ）不参加党的组织生活，或不交纳党费，或不做党所分配的工作，就被认为是自行脱党。",
+    "options": [
+      {
+        "key": "A",
+        "text": "一年"
+      },
+      {
+        "key": "B",
+        "text": "九个月"
+      },
+      {
+        "key": "C",
+        "text": "六个月"
+      },
+      {
+        "key": "D",
+        "text": "三个月"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "答案已按选项文本和课堂讲义核对。",
+    "source": "tju",
+    "difficulty": 2
+  },
+  {
+    "id": "dangzhang-single-020",
+    "section": "party-constitution",
+    "type": "single",
+    "stem": "按期转正，延长预备期，取消预备党员资格，都必须经（ ）讨论通过并报上级党委批准。",
+    "options": [
+      {
+        "key": "A",
+        "text": "支部大会"
+      },
+      {
+        "key": "B",
+        "text": "正式党员"
+      },
+      {
+        "key": "C",
+        "text": "民主生活会"
+      },
+      {
+        "key": "D",
+        "text": "入党申请人学习小组"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "答案已按选项文本和课堂讲义核对。",
+    "source": "tju",
+    "difficulty": 2
+  },
+  {
+    "id": "dangzhang-single-021",
+    "section": "party-constitution",
+    "type": "single",
+    "stem": "小天已经成为一名入党积极分子，经过党支部一年以上的培养教育和考察，基本具备党员条件。关于他从入党积极分子到成为预备党员的下一步流程，下列说法正确的是（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "党支部可直接将其列为发展对象，无需听取任何其他组织意见。"
+      },
+      {
+        "key": "B",
+        "text": "党支部需听取党小组、培养联系人、党员和群众意见，经支部委员会讨论同意并报上级党委备案后，方可列为发展对象。"
+      },
+      {
+        "key": "C",
+        "text": "他必须参加过集中培训并取得结业证书，这是确定为发展对象的唯一前提条件。"
+      },
+      {
+        "key": "D",
+        "text": "他需先通过所在学院的民主投票，得票率超过80%即可自动成为发展对象。"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "答案已按选项文本和课堂讲义核对。",
+    "source": "tju",
+    "difficulty": 2
+  },
+  {
+    "id": "dangzhang-single-022",
+    "section": "party-constitution",
+    "type": "single",
+    "stem": "《中国共产党发展党员工作细则》规定：发展对象应当有（ ）作入党介绍人。入党介绍人一般由培养联系人担任，也可由党组织指定。",
+    "options": [
+      {
+        "key": "A",
+        "text": "一名正式党员"
+      },
+      {
+        "key": "B",
+        "text": "两名正式党员"
+      },
+      {
+        "key": "C",
+        "text": "一名正式党员或两名预备党员"
+      },
+      {
+        "key": "D",
+        "text": "两名预备党员"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "答案已按选项文本和课堂讲义核对。",
+    "source": "tju",
+    "difficulty": 2
+  },
+  {
+    "id": "dangzhang-single-023",
+    "section": "party-constitution",
+    "type": "single",
+    "stem": "党章规定，党的最高领导机关是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "中央政治局"
+      },
+      {
+        "key": "B",
+        "text": "中央书记处"
+      },
+      {
+        "key": "C",
+        "text": "党的全国代表大会和它所产生的中央委员会"
+      },
+      {
+        "key": "D",
+        "text": "全国人民代表大会"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "答案已按选项文本和课堂讲义核对。",
+    "source": "tju",
+    "difficulty": 2
+  },
+  {
+    "id": "dangzhang-single-024",
+    "section": "party-constitution",
+    "type": "single",
+    "stem": "党的纪律处分有（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "警告、严重警告、撤销党内职务、留党察看、开除党籍"
+      },
+      {
+        "key": "B",
+        "text": "警告、撤销党内外职务；留党察看、取消党籍、开除党籍"
+      },
+      {
+        "key": "C",
+        "text": "警告、严重警告、撤职查办、留党察看、开除党籍"
+      },
+      {
+        "key": "D",
+        "text": "警告、严重警告、记过、留党察看、开除党籍"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "答案已按选项文本和课堂讲义核对。",
+    "source": "tju",
+    "difficulty": 2
+  },
+  {
+    "id": "dangzhang-single-025",
+    "section": "party-constitution",
+    "type": "single",
+    "stem": "党员不享有以下哪项权力？（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "决定权"
+      },
+      {
+        "key": "B",
+        "text": "表决权"
+      },
+      {
+        "key": "C",
+        "text": "选举权"
+      },
+      {
+        "key": "D",
+        "text": "被选举权"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "答案已按选项文本和课堂讲义核对。",
+    "source": "tju",
+    "difficulty": 2
+  },
+  {
+    "id": "dangzhang-single-026",
+    "section": "party-constitution",
+    "type": "single",
+    "stem": "党员的先进性，党员与一般群众的根本区别，就在于党员具有高度的（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "共产主义觉悟"
+      },
+      {
+        "key": "B",
+        "text": "组织纪律性"
+      },
+      {
+        "key": "C",
+        "text": "历史使命感与责任感"
+      },
+      {
+        "key": "D",
+        "text": "全心全意为人民服务的品质"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "答案已按选项文本和课堂讲义核对。",
+    "source": "tju",
+    "difficulty": 2
+  },
+  {
+    "id": "dangzhang-multi-001",
+    "section": "party-constitution",
+    "type": "multiple",
+    "stem": "党支部的“三会一课”制度的“三会”指的是______。",
+    "options": [
+      {
+        "key": "A",
+        "text": "支部党员大会"
+      },
+      {
+        "key": "B",
+        "text": "党员代表大会"
+      },
+      {
+        "key": "C",
+        "text": "支部委员会"
+      },
+      {
+        "key": "D",
+        "text": "党小组会"
+      }
+    ],
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 2
+  },
+  {
+    "id": "dangzhang-multi-002",
+    "section": "party-constitution",
+    "type": "multiple",
+    "stem": "新修订的《中国共产党纪律处分条例》把党章对纪律的要求整合成“六大纪律”，划出了党组织和党员不可触碰的底线，这“六大纪律”是______。",
+    "options": [
+      {
+        "key": "A",
+        "text": "政治纪律、组织纪律"
+      },
+      {
+        "key": "B",
+        "text": "财经纪律、保密纪律"
+      },
+      {
+        "key": "C",
+        "text": "廉洁纪律、群众纪律"
+      },
+      {
+        "key": "D",
+        "text": "工作纪律、生活纪律"
+      }
+    ],
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 2
+  },
+  {
+    "id": "dangzhang-multi-003",
+    "section": "party-constitution",
+    "type": "multiple",
+    "stem": "下列选项中，属于党员权利的有______。",
+    "options": [
+      {
+        "key": "A",
+        "text": "修改党的章程"
+      },
+      {
+        "key": "B",
+        "text": "对党的工作提出建议和倡议"
+      },
+      {
+        "key": "C",
+        "text": "参加党的有关会议，阅读党的有关文件，接受党的教育和培训"
+      },
+      {
+        "key": "D",
+        "text": "对其他党员进行教育、管理、监督和服务"
+      }
+    ],
+    "answer": [
+      "B",
+      "C"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 2
+  },
+  {
+    "id": "dangzhang-multi-004",
+    "section": "party-constitution",
+    "type": "multiple",
+    "stem": "党员在留党察看期间没有______。",
+    "options": [
+      {
+        "key": "A",
+        "text": "表决权"
+      },
+      {
+        "key": "B",
+        "text": "接受党的教育和培训的权利"
+      },
+      {
+        "key": "C",
+        "text": "对党的工作提出建议和倡议的权利"
+      },
+      {
+        "key": "D",
+        "text": "选举权和被选举权"
+      }
+    ],
+    "answer": [
+      "A",
+      "D"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 2
+  },
+  {
+    "id": "dangzhang-multi-005",
+    "section": "party-constitution",
+    "type": "multiple",
+    "stem": "下列选项中属于申请入党的基本条件的是:______。",
+    "options": [
+      {
+        "key": "A",
+        "text": "承认党的章程"
+      },
+      {
+        "key": "B",
+        "text": "愿意参加党的一个组织并在其中积极工作"
+      },
+      {
+        "key": "C",
+        "text": "按期交纳党费"
+      },
+      {
+        "key": "D",
+        "text": "执行党的决议"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 2
+  },
+  {
+    "id": "dangzhang-multi-006",
+    "section": "party-constitution",
+    "type": "multiple",
+    "stem": "从申请入党到成为一名共产党员必须经过的程序包括：______。",
+    "options": [
+      {
+        "key": "A",
+        "text": "被确定为入党积极分子"
+      },
+      {
+        "key": "B",
+        "text": "被确定为发展对象"
+      },
+      {
+        "key": "C",
+        "text": "被确定为预备党员"
+      },
+      {
+        "key": "D",
+        "text": "预备党员转正"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 2
+  },
+  {
+    "id": "dangzhang-multi-007",
+    "section": "party-constitution",
+    "type": "multiple",
+    "stem": "中国共产党党徽为______组成的图案。",
+    "options": [
+      {
+        "key": "A",
+        "text": "五角星"
+      },
+      {
+        "key": "B",
+        "text": "镰刀"
+      },
+      {
+        "key": "C",
+        "text": "稻穗"
+      },
+      {
+        "key": "D",
+        "text": "锤头"
+      }
+    ],
+    "answer": [
+      "B",
+      "D"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 2
+  },
+  {
+    "id": "dangzhang-multi-008",
+    "section": "party-constitution",
+    "type": "multiple",
+    "stem": "党章规定，对党员的纪律处分包括：______。",
+    "options": [
+      {
+        "key": "A",
+        "text": "警告"
+      },
+      {
+        "key": "B",
+        "text": "严重警告"
+      },
+      {
+        "key": "C",
+        "text": "撤销党内职务"
+      },
+      {
+        "key": "D",
+        "text": "留党察看"
+      },
+      {
+        "key": "E",
+        "text": "开除党籍"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 2
+  },
+  {
+    "id": "dangzhang-multi-009",
+    "section": "party-constitution",
+    "type": "multiple",
+    "stem": "关于预备党员的权利与党龄，下列说法正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "预备党员的权利同正式党员一样，但没有表决权、选举权和被选举权"
+      },
+      {
+        "key": "B",
+        "text": "预备党员的预备期为一年。需要继续考察和教育的，可以延长预备期，但不能超过一年"
+      },
+      {
+        "key": "C",
+        "text": "党龄从其被接收为预备党员之日算起"
+      },
+      {
+        "key": "D",
+        "text": "党龄从预备党员被批准转为正式党员之日算起"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "答案已按选项文本和课堂讲义核对。",
+    "source": "tju",
+    "difficulty": 2
+  },
+  {
+    "id": "dangzhang-multi-010",
+    "section": "party-constitution",
+    "type": "multiple",
+    "stem": "【多选题】党章规定，党的组织系统是由（ ）组成的。",
+    "options": [
+      {
+        "key": "A",
+        "text": "中央组织"
+      },
+      {
+        "key": "B",
+        "text": "地方组织"
+      },
+      {
+        "key": "C",
+        "text": "基层组织"
+      },
+      {
+        "key": "D",
+        "text": "共青团组织"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "答案已按选项文本和课堂讲义核对。",
+    "source": "tju",
+    "difficulty": 2
+  },
+  {
+    "id": "dangzhang-multi-011",
+    "section": "party-constitution",
+    "type": "multiple",
+    "stem": "【多选题】《中国共产党发展党员工作细则》规定：申请加入中国共产党的起码条件是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "年满十八岁的中国工人、农民、军人、知识分子和其他社会阶层的先进分子"
+      },
+      {
+        "key": "B",
+        "text": "承认党的纲领和章程"
+      },
+      {
+        "key": "C",
+        "text": "执行党的决议和按期交纳党费"
+      },
+      {
+        "key": "D",
+        "text": "愿意参加党的一个组织并在其中积极工作"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "答案已按选项文本和课堂讲义核对。",
+    "source": "tju",
+    "difficulty": 2
+  },
+  {
+    "id": "dangzhang-multi-012",
+    "section": "party-constitution",
+    "type": "multiple",
+    "stem": "【多选题】以下（ ）组织不能审批预备党员？",
+    "options": [
+      {
+        "key": "A",
+        "text": "党委（工委）"
+      },
+      {
+        "key": "B",
+        "text": "乡镇（街道）党委所属的基层党委(工委)"
+      },
+      {
+        "key": "C",
+        "text": "临时党组织"
+      },
+      {
+        "key": "D",
+        "text": "党组"
+      }
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "答案已按选项文本和课堂讲义核对。",
+    "source": "tju",
+    "difficulty": 2
+  },
+  {
+    "id": "dangzhang-short-001",
+    "section": "party-constitution",
+    "type": "short",
+    "stem": "新时代党员要牢记党的初心和使命，牢记党的性质和宗旨。请简述中国共产党的性质。",
+    "referenceAnswer": "中国共产党是中国工人阶级的先锋队，同时是中国人民和中华民族的先锋队，是中国特色社会主义事业的领导核心，代表中国先进生产力的发展要求，代表中国先进文化的前进方向，代表中国最广大人民的根本利益。",
+    "explanation": "答题要点按参考答案和课堂讲义整理。",
+    "source": "ccnu",
+    "difficulty": 2,
+    "keyPoints": []
+  },
+  {
+    "id": "dangzhang-short-002",
+    "section": "party-constitution",
+    "type": "short",
+    "stem": "中国共产党的最终目标和宗旨是什么？",
+    "referenceAnswer": "最终目标：实现共产主义。宗旨：全心全意为人民服务，把人民的利益放在第一位。",
+    "explanation": "答题要点按参考答案和课堂讲义整理。",
+    "source": "ccnu",
+    "difficulty": 2,
+    "keyPoints": []
+  },
+  {
+    "id": "dangzhang-short-003",
+    "section": "party-constitution",
+    "type": "short",
+    "stem": "党的二十大报告中105次提到“人民”，习近平总书记始终把“人民”这一核心理念贯穿在他一步一个脚印的公仆道路之中。请简述党的群众路线内容。",
+    "referenceAnswer": "党的群众路线是一切为了群众，一切依靠群众，从群众中来，到群众中去，把党的正确主张变为群众的自觉行动。",
+    "explanation": "答题要点按参考答案和课堂讲义整理。",
+    "source": "ccnu",
+    "difficulty": 2,
+    "keyPoints": []
+  },
+  {
+    "id": "dangzhang-short-004",
+    "section": "party-constitution",
+    "type": "short",
+    "stem": "什么叫民主集中制？",
+    "referenceAnswer": "民主集中制就是在民主基础上的集中和在集中指导下的民主。",
+    "explanation": "答题要点按参考答案和课堂讲义整理。",
+    "source": "ccnu",
+    "difficulty": 2,
+    "keyPoints": []
+  },
+  {
+    "id": "dangzhang-short-005",
+    "section": "party-constitution",
+    "type": "short",
+    "stem": "对党员的纪律处分有几种，分别是什么？",
+    "referenceAnswer": "五种。分别是：警告、严重警告、撤销党内职务、留党察看、开除党籍。",
+    "explanation": "答题要点按参考答案和课堂讲义整理。",
+    "source": "ccnu",
+    "difficulty": 2,
+    "keyPoints": []
+  },
+  {
+    "id": "dangzhang-short-006",
+    "section": "party-constitution",
+    "type": "short",
+    "stem": "每一个党员都必须严守党的“六大纪律”，“六大纪律”是指什么？",
+    "referenceAnswer": "党的“六大纪律”具体是指：政治纪律，组织纪律，群众纪律，廉洁纪律，工作纪律，生活纪律。",
+    "explanation": "答题要点按参考答案和课堂讲义整理。",
+    "source": "ccnu",
+    "difficulty": 2,
+    "keyPoints": []
+  },
+  {
+    "id": "dangzhang-short-007",
+    "section": "party-constitution",
+    "type": "short",
+    "stem": "民主集中制的基本内容中的四个服从分别指什么？",
+    "referenceAnswer": "（一）党员个人服从党的组织。（二）少数服从多数。（三）下级组织服从上级组织。（四）全党各个组织和全体党员服从党的全国代表大会和中央委员会。",
+    "explanation": "答题要点按参考答案和课堂讲义整理。",
+    "source": "ccnu",
+    "difficulty": 2,
+    "keyPoints": []
+  },
+  {
+    "id": "dangzhang-short-008",
+    "section": "party-constitution",
+    "type": "short",
+    "stem": "党员的权利有哪些？",
+    "referenceAnswer": "党员享有下列权利：（一）参加党的有关会议，阅读党的有关文件，接受党的教育和培训。（二）在党的会议上和党报党刊上，参加关于党的政策问题的讨论。（三）对党的工作提出建议和倡议。（四）在党的会议上有根据地批评党的任何组织和任何党员，向党负责地揭发、检举党的任何组织和任何党员违法乱纪的事实，要求处分违法乱纪的党员，要求罢免或撤换不称职的干部。（五）行使表决权、选举权，有被选举权。（六）在党组织讨论决定对党员的党纪处分或作出鉴定时，本人有权参加和进行申辩，其他党员可以为他作证和辩护。（七）对党的决议和政策如有不同意见，在坚决执行的前提下，可以声明保留，并且可以把自己的意见向党的上级组织直至中央提出。（八）向党的上级组织直至中央提出请求、申诉和控告，并要求有关组织给以负责的答复。",
+    "explanation": "答题要点按参考答案和课堂讲义整理。",
+    "source": "ccnu",
+    "difficulty": 2,
+    "keyPoints": []
+  },
+  {
+    "id": "dangzhang-short-009",
+    "section": "party-constitution",
+    "type": "short",
+    "stem": "申请加入中国共产党应具备哪些基本条件？",
+    "referenceAnswer": "年满十八岁的中国工人、农民、军人、知识分子和其他社会阶层的先进分子，承认党的纲领和章程，愿意参加党的一个组织并在其中积极工作、执行党的决议和按期交纳党费的，可以申请加入中国共产党。",
+    "explanation": "答题要点按参考答案和课堂讲义整理。",
+    "source": "ccnu",
+    "difficulty": 2,
+    "keyPoints": []
+  },
+  {
+    "id": "dangzhang-essay-001",
+    "section": "party-constitution",
+    "type": "essay",
+    "stem": "中国共产党是以全心全意为人民服务为宗旨的马克思主义政党，这一宗旨的内涵是什么？",
+    "referenceAnswer": "一是党代表最广大人民的根本利益，而不是仅仅代表某个地区、某个民族、某个行业无产阶级的利益，更不代表某个宗派的利益。党的服务对象包括了整个无产阶级和各族劳动人民；同时，它的服务不是一时一事，而是贯穿于共产主义运动全过程。毛泽东指出：“全心全意地为人民服务，一刻也不脱离群众；一切从人民的利益出发，而不是从个人或小集团的利益出发；向人民负责和向党的领导机关负责的一致性；这些就是我们的出发点。”二是党的利益同广大人民群众的根本利益是完全一致的，党员同广大劳动人民之间是同甘苦、共命运的关系，党为人民服务是主动的、自觉的、不带任何条件的和全心全意的。三是党既坚持一切为了人民和一切依靠人民，又善于领导人民前进。同剥削阶级的政党相反，工人阶级政党不是把人民群众当作自己的工具，而是自觉地认定自己是人民群众在特定历史时期完成特定历史任务的工具。",
+    "explanation": "答题要点按参考答案和课堂讲义整理。",
+    "source": "ccnu",
+    "difficulty": 3,
+    "outline": [],
+    "scoringPoints": []
+  },
+  {
+    "id": "dangzhang-essay-002",
+    "section": "party-constitution",
+    "type": "essay",
+    "stem": "试述党员的义务和权利的关系。",
+    "referenceAnswer": "（1）党章规定的党员的义务和权利，是党员的行为准则和履行这些行为准则的必要条件。党员的义务和权利的实质在于发挥共产党员的先锋模范作用，保持共产党员的先进性。（2）党员的义务和权利是辩证统一的关系。党员的义务和权利相互依存，相辅相成。履行义务是行使权利的前提，行使权利是履行义务的保证。（3）作为一个共产党员，首先要自觉履行党员的义务，以共产党员的标准严格要求自己；同时，要正确行使党员的权利，敢于维护自己的权利，以保证履行党员的义务。",
+    "explanation": "答题要点按参考答案和课堂讲义整理。",
+    "source": "ccnu",
+    "difficulty": 3,
+    "outline": [],
+    "scoringPoints": []
+  },
+  {
+    "id": "dangzhang-essay-003",
+    "section": "party-constitution",
+    "type": "essay",
+    "stem": "结合实际，谈谈如何认真学习党章，自觉遵守党章，切实贯彻党章，坚决维护党章。",
+    "referenceAnswer": "（1）学习党章，就要加强党的意识和党性观念。 （2）遵守党章，就要自觉遵守党的原则和纪律。 （3）贯彻党章，就要努力提高党的执政能力，加强先进性建设。 （4）维护党章，就要主动带头遵守党章，坚决维护党章。（此题为开放性试题）",
+    "explanation": "答题要点按参考答案和课堂讲义整理。",
+    "source": "ccnu",
+    "difficulty": 3,
+    "outline": [],
+    "scoringPoints": []
+  },
+  {
+    "id": "dangzhang-fill-001",
+    "section": "party-constitution",
+    "type": "fill",
+    "stem": "中国共产党是中国____的先锋队，同时是____的先锋队。",
+    "explanation": "两个先锋队表述。",
+    "source": "tju",
+    "difficulty": 2,
+    "blanks": [
+      [
+        "工人阶级"
+      ],
+      [
+        "中国人民和中华民族"
+      ]
+    ]
+  },
+  {
+    "id": "dangzhang-fill-002",
+    "section": "party-constitution",
+    "type": "fill",
+    "stem": "我们党的最高理想和最终目标是____。",
+    "explanation": "党章总纲规定。",
+    "source": "tju",
+    "difficulty": 2,
+    "blanks": [
+      [
+        "实现共产主义"
+      ]
+    ]
+  },
+  {
+    "id": "dangzhang-fill-003",
+    "section": "party-constitution",
+    "type": "fill",
+    "stem": "中国共产党的宗旨是____。",
+    "explanation": "党的根本宗旨。",
+    "source": "tju",
+    "difficulty": 2,
+    "blanks": [
+      [
+        "全心全意为人民服务"
+      ]
+    ]
+  },
+  {
+    "id": "dangzhang-fill-004",
+    "section": "party-constitution",
+    "type": "fill",
+    "stem": "预备党员没有表决权、____、被选举权。",
+    "explanation": "预备党员的权利限制。",
+    "source": "tju",
+    "difficulty": 2,
+    "blanks": [
+      [
+        "选举权"
+      ]
+    ]
+  },
+  {
+    "id": "dangzhang-fill-005",
+    "section": "party-constitution",
+    "type": "fill",
+    "stem": "发展党员，必须把____标准放在首位，经过党的支部，坚持____的原则。",
+    "explanation": "发展党员工作细则和党章规定。",
+    "source": "tju",
+    "difficulty": 2,
+    "blanks": [
+      [
+        "政治"
+      ],
+      [
+        "个别吸收"
+      ]
+    ]
+  },
+  {
+    "id": "dangzhang-fill-006",
+    "section": "party-constitution",
+    "type": "fill",
+    "stem": "党的纪律处分有五种：警告、____、____、____、开除党籍。",
+    "explanation": "五种纪律处分按轻重顺序。",
+    "source": "tju",
+    "difficulty": 2,
+    "blanks": [
+      [
+        "严重警告"
+      ],
+      [
+        "撤销党内职务"
+      ],
+      [
+        "留党察看"
+      ]
+    ]
+  },
+  {
+    "id": "dangzhang-fill-007",
+    "section": "party-constitution",
+    "type": "fill",
+    "stem": "“两个维护”是指坚决维护习近平总书记在党中央和全党的核心地位，坚决维护____。",
+    "explanation": "“两个维护”的完整表述。",
+    "source": "tju",
+    "difficulty": 2,
+    "blanks": [
+      [
+        "党中央权威和集中统一领导"
+      ]
+    ]
+  },
+  {
+    "id": "dangzhang-fill-008",
+    "section": "party-constitution",
+    "type": "fill",
+    "stem": "____是我党的根本组织原则和组织制度。",
+    "explanation": "民主集中制是党的根本组织原则。",
+    "source": "tju",
+    "difficulty": 2,
+    "blanks": [
+      [
+        "民主集中制"
+      ]
+    ]
+  },
+  {
+    "id": "dangshi-single-001",
+    "section": "party-history",
+    "type": "single",
+    "stem": "中国共产党人的初心和使命是______。",
+    "options": [
+      {
+        "key": "A",
+        "text": "为中国人民谋幸福，为中华民族谋复兴"
+      },
+      {
+        "key": "B",
+        "text": "坚持人民民主"
+      },
+      {
+        "key": "C",
+        "text": "解放和发展生产力"
+      },
+      {
+        "key": "D",
+        "text": "密切联系群众"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 1
+  },
+  {
+    "id": "dangshi-single-002",
+    "section": "party-history",
+    "type": "single",
+    "stem": "毛泽东思想活的灵魂有三个基本方面，即______。",
+    "options": [
+      {
+        "key": "A",
+        "text": "实事求是，群众路线，独立自主"
+      },
+      {
+        "key": "B",
+        "text": "辩证法，唯物论，实事求是"
+      },
+      {
+        "key": "C",
+        "text": "实事求是，解放思想，独立自主"
+      },
+      {
+        "key": "D",
+        "text": "实事求是，武装斗争，理论联系实际"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 1
+  },
+  {
+    "id": "dangshi-single-003",
+    "section": "party-history",
+    "type": "single",
+    "stem": "在中国最早宣传马克思主义，被称作颂扬俄国十月革命第一人的是______。",
+    "options": [
+      {
+        "key": "A",
+        "text": "陈独秀"
+      },
+      {
+        "key": "B",
+        "text": "李大钊"
+      },
+      {
+        "key": "C",
+        "text": "毛泽东"
+      },
+      {
+        "key": "D",
+        "text": "蔡和森"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 1
+  },
+  {
+    "id": "dangshi-single-004",
+    "section": "party-history",
+    "type": "single",
+    "stem": "反对______以整顿学风，是1942年开始的全党普遍整风运动的主要内容之一。",
+    "options": [
+      {
+        "key": "A",
+        "text": "主观主义"
+      },
+      {
+        "key": "B",
+        "text": "封建主义"
+      },
+      {
+        "key": "C",
+        "text": "自由主义"
+      },
+      {
+        "key": "D",
+        "text": "官僚主义"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 1
+  },
+  {
+    "id": "dangshi-single-005",
+    "section": "party-history",
+    "type": "single",
+    "stem": "______将科学发展观确定为“党必须长期坚持的指导思想”。",
+    "options": [
+      {
+        "key": "A",
+        "text": "党的十二大"
+      },
+      {
+        "key": "B",
+        "text": "党的十五大"
+      },
+      {
+        "key": "C",
+        "text": "党的十六大"
+      },
+      {
+        "key": "D",
+        "text": "党的十八大"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 1
+  },
+  {
+    "id": "dangshi-single-006",
+    "section": "party-history",
+    "type": "single",
+    "stem": "中国特色社会主义是社会主义而不是其他什么主义。社会主义制度在中国确立的主要标志是______。",
+    "options": [
+      {
+        "key": "A",
+        "text": "中华人民共和国的成立"
+      },
+      {
+        "key": "B",
+        "text": "第一个五年计划的完成"
+      },
+      {
+        "key": "C",
+        "text": "三大改造的完成"
+      },
+      {
+        "key": "D",
+        "text": "东北工业基地的形成"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 1
+  },
+  {
+    "id": "dangshi-single-007",
+    "section": "party-history",
+    "type": "single",
+    "stem": "______是当代中国马克思主义、21世纪马克思主义，是中华文化和中国精神的时代精华，实现了马克思主义中国化的新的飞跃。",
+    "options": [
+      {
+        "key": "A",
+        "text": "习近平新时代中国特色社会主义思想"
+      },
+      {
+        "key": "B",
+        "text": "科学发展观"
+      },
+      {
+        "key": "C",
+        "text": "“三个代表”重要思想"
+      },
+      {
+        "key": "D",
+        "text": "邓小平理论"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 1
+  },
+  {
+    "id": "dangshi-single-008",
+    "section": "party-history",
+    "type": "single",
+    "stem": "______将习近平新时代中国特色社会主义思想写入党章。",
+    "options": [
+      {
+        "key": "A",
+        "text": "党的十五大"
+      },
+      {
+        "key": "B",
+        "text": "党的十六大"
+      },
+      {
+        "key": "C",
+        "text": "党的十八大"
+      },
+      {
+        "key": "D",
+        "text": "党的十九大"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 1
+  },
+  {
+    "id": "dangshi-single-009",
+    "section": "party-history",
+    "type": "single",
+    "stem": "中国共产党第二十次全国代表大会，是在全党全国各族人民迈上全面建设社会主义现代化国家新征程、向______奋斗目标进军的关键时刻召开的一次十分重要的大会。",
+    "options": [
+      {
+        "key": "A",
+        "text": "第一个百年"
+      },
+      {
+        "key": "B",
+        "text": "第二个百年"
+      },
+      {
+        "key": "C",
+        "text": "第三个百年"
+      },
+      {
+        "key": "D",
+        "text": "第四个百年"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 1
+  },
+  {
+    "id": "dangshi-single-010",
+    "section": "party-history",
+    "type": "single",
+    "stem": "在中共一大上来自于武汉的党代表是（）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "王尽美"
+      },
+      {
+        "key": "B",
+        "text": "李达"
+      },
+      {
+        "key": "C",
+        "text": "陈潭秋"
+      },
+      {
+        "key": "D",
+        "text": "毛泽东"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "答案已按选项文本和课堂讲义核对。",
+    "source": "tju",
+    "difficulty": 2
+  },
+  {
+    "id": "dangshi-single-011",
+    "section": "party-history",
+    "type": "single",
+    "stem": "中国共产党一大选举（）为党的领导机构——中央局的书记。",
+    "options": [
+      {
+        "key": "A",
+        "text": "董必武"
+      },
+      {
+        "key": "B",
+        "text": "李大钊"
+      },
+      {
+        "key": "C",
+        "text": "毛泽东"
+      },
+      {
+        "key": "D",
+        "text": "陈独秀"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "答案已按选项文本和课堂讲义核对。",
+    "source": "tju",
+    "difficulty": 2
+  },
+  {
+    "id": "dangshi-single-012",
+    "section": "party-history",
+    "type": "single",
+    "stem": "在抗日战争即将取得胜利的前夜，1945年4月23日至6月11日，中国共产党第七次全国代表大会在延安召开。中共七大把党在长期奋斗中形成的优良作风概括为三大作风，分别为（ ）。①理论和实践相结合的作风 ②人民群众紧密联系在一起的作风③坚持为人民服务的作风 ④实事求是的作风⑤自我批评的作风",
+    "options": [
+      {
+        "key": "A",
+        "text": "①④⑤"
+      },
+      {
+        "key": "B",
+        "text": "②③④"
+      },
+      {
+        "key": "C",
+        "text": "①②⑤"
+      },
+      {
+        "key": "D",
+        "text": "②③⑤"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "答案已按选项文本和课堂讲义核对。",
+    "source": "tju",
+    "difficulty": 2
+  },
+  {
+    "id": "dangshi-single-013",
+    "section": "party-history",
+    "type": "single",
+    "stem": "中国共产党人的初心和使命，就是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "为中国人民谋幸福，为中华民族谋复兴"
+      },
+      {
+        "key": "B",
+        "text": "人民谋福利，实现中国梦"
+      },
+      {
+        "key": "C",
+        "text": "社会和谐，国家富强"
+      },
+      {
+        "key": "D",
+        "text": "民族独立，人民解放"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "答案已按选项文本和课堂讲义核对。",
+    "source": "tju",
+    "difficulty": 2
+  },
+  {
+    "id": "dangshi-single-014",
+    "section": "party-history",
+    "type": "single",
+    "stem": "十九大的主题是：不忘初心，（），高举中国特色社会主义伟大旗帜，决胜全面建成小康社会，夺取新时代中国特色社会主义伟大胜利，为实现中华民族伟大复兴的中国梦不懈奋斗。",
+    "options": [
+      {
+        "key": "A",
+        "text": "继续前进"
+      },
+      {
+        "key": "B",
+        "text": "砥砺前行"
+      },
+      {
+        "key": "C",
+        "text": "牢记使命"
+      },
+      {
+        "key": "D",
+        "text": "方得始终"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "答案已按选项文本和课堂讲义核对。",
+    "source": "tju",
+    "difficulty": 2
+  },
+  {
+    "id": "dangshi-single-015",
+    "section": "party-history",
+    "type": "single",
+    "stem": "“守初心、担使命、（）、抓落实”的总要求，是根据新时代党的建设任务、针对党内存在的突出问题、结合“不忘初心，牢记使命”主题教育的特点提出来的。",
+    "options": [
+      {
+        "key": "A",
+        "text": "存底线"
+      },
+      {
+        "key": "B",
+        "text": "明公私"
+      },
+      {
+        "key": "C",
+        "text": "知敬畏"
+      },
+      {
+        "key": "D",
+        "text": "找差距"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "答案已按选项文本和课堂讲义核对。",
+    "source": "tju",
+    "difficulty": 2
+  },
+  {
+    "id": "dangshi-single-016",
+    "section": "party-history",
+    "type": "single",
+    "stem": "坚持和加强党的全面领导，坚持党要管党、全面从严治党，弘扬坚持真理、坚守理想，践行初心、担当使命，不怕牺牲、英勇斗争，对党忠诚、不负人民的伟大建党精神，加强党的长期执政能力建设、先进性和纯洁性建设，以改革创新精神全面推进党的建设新的伟大工程，以党的（ ）为统领，全面推进党的政治建设、思想建设、组织建设、作风建设、纪律建设，把制度建设贯穿其中，深入推进反腐败斗争，全面提高党的建设科学化水平，以伟大自我革命引领伟大社会革命。",
+    "options": [
+      {
+        "key": "A",
+        "text": "思想建设"
+      },
+      {
+        "key": "B",
+        "text": "作风建设"
+      },
+      {
+        "key": "C",
+        "text": "纪律建设"
+      },
+      {
+        "key": "D",
+        "text": "政治建设"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "答案已按选项文本和课堂讲义核对。",
+    "source": "tju",
+    "difficulty": 2
+  },
+  {
+    "id": "dangshi-single-017",
+    "section": "party-history",
+    "type": "single",
+    "stem": "中国特色社会主义进入新时代，意味着近代以来久经磨难的中华民族迎来了从站起来、富起来到强起来的伟大飞跃，迎来了实现（ ）的光明前景。",
+    "options": [
+      {
+        "key": "A",
+        "text": "全面建成小康社会"
+      },
+      {
+        "key": "B",
+        "text": "中华民族伟大复兴"
+      },
+      {
+        "key": "C",
+        "text": "国家富强"
+      },
+      {
+        "key": "D",
+        "text": "人民幸福"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "答案已按选项文本和课堂讲义核对。",
+    "source": "tju",
+    "difficulty": 2
+  },
+  {
+    "id": "dangshi-single-018",
+    "section": "party-history",
+    "type": "single",
+    "stem": "中共七大是中国共产党在民主革命时期召开的最重要的一次代表大会，主要是因为（）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "毛泽东在会上作了《论联合政府》的报告"
+      },
+      {
+        "key": "B",
+        "text": "大会选举了以毛泽东为首的中央领导集体"
+      },
+      {
+        "key": "C",
+        "text": "大会确立了毛泽东思想为党的指导思想"
+      },
+      {
+        "key": "D",
+        "text": "大会指定了党的政治路线"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "答案已按选项文本和课堂讲义核对。",
+    "source": "tju",
+    "difficulty": 2
+  },
+  {
+    "id": "dangshi-single-019",
+    "section": "party-history",
+    "type": "single",
+    "stem": "党的十九届四中全会要求，把（ ）作为加强党的建设的永恒课题和全体党员、干部的终身课题，形成长效机制，坚持不懈锤炼党员、干部忠诚干净担当的政治品格。",
+    "options": [
+      {
+        "key": "A",
+        "text": "终身学习"
+      },
+      {
+        "key": "B",
+        "text": "为人民服务"
+      },
+      {
+        "key": "C",
+        "text": "脚踏实地、砥砺前行"
+      },
+      {
+        "key": "D",
+        "text": "不忘初心、牢记使命"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "答案已按选项文本和课堂讲义核对。",
+    "source": "tju",
+    "difficulty": 2
+  },
+  {
+    "id": "dangshi-multi-001",
+    "section": "party-history",
+    "type": "multiple",
+    "stem": "十年来，我们经历了对党和人民事业具有重大现实意义和深远历史意义的三件大事，它们分别是______。",
+    "options": [
+      {
+        "key": "A",
+        "text": "迎来中国共产党成立一百周年"
+      },
+      {
+        "key": "B",
+        "text": "中国特色社会主义进入新时代"
+      },
+      {
+        "key": "C",
+        "text": "完成脱贫攻坚、全面建成小康社会的历史任务，实现第一个百年奋斗目标"
+      },
+      {
+        "key": "D",
+        "text": "开启全面建设社会主义现代化国家新征程"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 2
+  },
+  {
+    "id": "dangshi-multi-002",
+    "section": "party-history",
+    "type": "multiple",
+    "stem": "被称为中国共产党历史上的两个伟大转折点是______。",
+    "options": [
+      {
+        "key": "A",
+        "text": "八七会议"
+      },
+      {
+        "key": "B",
+        "text": "遵义会议"
+      },
+      {
+        "key": "C",
+        "text": "十一届三中全会"
+      },
+      {
+        "key": "D",
+        "text": "中共三大"
+      }
+    ],
+    "answer": [
+      "B",
+      "C"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 2
+  },
+  {
+    "id": "dangshi-multi-003",
+    "section": "party-history",
+    "type": "multiple",
+    "stem": "党的十八大以来，党中央鲜明强调“四个意识”“两个维护”，提出一系列明确要求,四个意识是______。",
+    "options": [
+      {
+        "key": "A",
+        "text": "政治意识"
+      },
+      {
+        "key": "B",
+        "text": "大局意识"
+      },
+      {
+        "key": "C",
+        "text": "核心意识"
+      },
+      {
+        "key": "D",
+        "text": "看齐意识"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 2
+  },
+  {
+    "id": "dangshi-multi-004",
+    "section": "party-history",
+    "type": "multiple",
+    "stem": "全党必须高举中国特色社会主义伟大旗帜，牢固树立中国特色社会主义______，确保党和国家事业始终沿着正确方向胜利前进。",
+    "options": [
+      {
+        "key": "A",
+        "text": "道路自信"
+      },
+      {
+        "key": "B",
+        "text": "理论自信"
+      },
+      {
+        "key": "C",
+        "text": "制度自信"
+      },
+      {
+        "key": "D",
+        "text": "文化自信"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "答案已按现行党章和课堂讲义核对。",
+    "source": "ccnu",
+    "difficulty": 2
+  },
+  {
+    "id": "dangshi-multi-005",
+    "section": "party-history",
+    "type": "multiple",
+    "stem": "中共七大总结历史经验，把党在长期奋斗中形成的优良传统作风概括为三大作风，三大作风的内涵为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "理论和实践相结合的作风"
+      },
+      {
+        "key": "B",
+        "text": "和人民群众紧密联系在一起的作风"
+      },
+      {
+        "key": "C",
+        "text": "实事求是的作风"
+      },
+      {
+        "key": "D",
+        "text": "批评和自我批评的作风"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "答案已按选项文本和课堂讲义核对。",
+    "source": "tju",
+    "difficulty": 2
+  },
+  {
+    "id": "dangshi-multi-006",
+    "section": "party-history",
+    "type": "multiple",
+    "stem": "十一届三中全会是建国以来党的历史上具有深远意义的伟大转折。下列关于它的说法正确的是（）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "审查和解决历史上遗留的一批重大问题和一些重要领导人的功过是非问题，开始了系统清理重大历史是非的拨乱反正。"
+      },
+      {
+        "key": "B",
+        "text": "形成以华国锋为核心的党中央领导集体，取得了组织路线拨乱反正的最重要成果；恢复党的民主集中制的优良传统，提出使民主制度化、法律化的重要任务"
+      },
+      {
+        "key": "C",
+        "text": "这次全会彻底否定“两个凡是”的方针，重新确立解放思想、实事求是的指导思想，实现了思想路线的拨乱反正"
+      },
+      {
+        "key": "D",
+        "text": "停止使用“以阶级斗争为纲”的口号，作出工作重点转移的决策，实现了政治路线的拨乱反正"
+      }
+    ],
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "答案已按选项文本和课堂讲义核对。",
+    "source": "tju",
+    "difficulty": 2
+  },
+  {
+    "id": "dangshi-short-001",
+    "section": "party-history",
+    "type": "short",
+    "stem": "中国共产党于哪一年成立？成立的标志是什么？",
+    "referenceAnswer": "时间：1921年；标志：中共一大的召开。",
+    "explanation": "答题要点按参考答案和课堂讲义整理。",
+    "source": "ccnu",
+    "difficulty": 2,
+    "keyPoints": []
+  },
+  {
+    "id": "dangshi-short-002",
+    "section": "party-history",
+    "type": "short",
+    "stem": "我国新民主主义革命开始和胜利的标志事件分别是什么？",
+    "referenceAnswer": "开始标志：1919年五四运动；胜利标志：1949年新中国的成立。",
+    "explanation": "答题要点按参考答案和课堂讲义整理。",
+    "source": "ccnu",
+    "difficulty": 2,
+    "keyPoints": []
+  },
+  {
+    "id": "dangshi-short-003",
+    "section": "party-history",
+    "type": "short",
+    "stem": "中国共产党独立领导革命战争、创建人民军队、建立农村革命根据地起始于哪两次武装起义？",
+    "referenceAnswer": "南昌起义和秋收起义。",
+    "explanation": "答题要点按参考答案和课堂讲义整理。",
+    "source": "ccnu",
+    "difficulty": 2,
+    "keyPoints": []
+  },
+  {
+    "id": "dangshi-short-004",
+    "section": "party-history",
+    "type": "short",
+    "stem": "中国共产党在中国革命中战胜敌人的三大法宝是什么？",
+    "referenceAnswer": "统一战线、武装斗争、党的建设，是中国共产党在中国革命中战胜敌人的三大法宝。",
+    "explanation": "答题要点按参考答案和课堂讲义整理。",
+    "source": "ccnu",
+    "difficulty": 2,
+    "keyPoints": []
+  },
+  {
+    "id": "dangshi-short-005",
+    "section": "party-history",
+    "type": "short",
+    "stem": "中华人民共和国成立的伟大意义是什么？",
+    "referenceAnswer": "中华人民共和国的成立，结束了100多年来帝国主义勾结封建统治者剥削压迫中国各族人民和内外战乱频繁、国家四分五裂的局面，实现了梦寐以求的民族解放和国家独立，开辟了中国历史的新纪元。它深刻影响了世界历史发展进程，在约占世界人口1/4、领土面积位于世界第三的中国，冲破了帝国主义的东方战线，大大加强了世界和平民主和社会主义阵营的力量，极大地改变了世界政治格局。",
+    "explanation": "答题要点按参考答案和课堂讲义整理。",
+    "source": "ccnu",
+    "difficulty": 2,
+    "keyPoints": []
+  },
+  {
+    "id": "dangshi-short-006",
+    "section": "party-history",
+    "type": "short",
+    "stem": "脱贫攻坚战中的“两不愁三保障”具体指什么？",
+    "referenceAnswer": "“两不愁三保障”是指不愁吃、不愁穿，义务教育、基本医疗、住房安全有保障。",
+    "explanation": "答题要点按参考答案和课堂讲义整理。",
+    "source": "ccnu",
+    "difficulty": 2,
+    "keyPoints": []
+  },
+  {
+    "id": "dangshi-essay-001",
+    "section": "party-history",
+    "type": "essay",
+    "stem": "请谈谈新民主主义革命胜利的历史意义。",
+    "referenceAnswer": "新民主主义革命的胜利，使中华民族的历史发生了翻天覆地的变化。从此结束了帝国主义、殖民主义势力奴役中国各族人民的历史，实现了梦寐以求的民族解放和国家独立。中国人民从此站立起来，当家作主，真正成为新国家、新社会的主人，中华民族以崭新的姿态屹立于世界民族之林，中国历史开始了新的纪元。",
+    "explanation": "答题要点按参考答案和课堂讲义整理。",
+    "source": "ccnu",
+    "difficulty": 3,
+    "outline": [],
+    "scoringPoints": []
+  },
+  {
+    "id": "dangshi-essay-002",
+    "section": "party-history",
+    "type": "essay",
+    "stem": "请谈谈中国共产党诞生的历史必然性。",
+    "referenceAnswer": "中国共产党的诞生是中国革命历史发展的必然结果。第一，中国共产党的诞生是马克思列宁主义在中国广泛传播的结果。第二，中国共产党的诞生是中国工人阶级解放斗争的需要。第三，中国共产党的诞生是中国民主革命发展的需要。第四，中国共产党的诞生是马克思列宁主义同中国革命实际相结合的结果。",
+    "explanation": "答题要点按参考答案和课堂讲义整理。",
+    "source": "ccnu",
+    "difficulty": 3,
+    "outline": [],
+    "scoringPoints": []
+  },
+  {
+    "id": "dangshi-essay-003",
+    "section": "party-history",
+    "type": "essay",
+    "stem": "中国特色社会主义进入新时代意味着什么？",
+    "referenceAnswer": "中国特色社会主义进入新时代，意味着近代以来久经磨难的中华民族迎来了从站起来、富起来到强起来的伟大飞跃，迎来了实现中华民族伟大复兴的光明前景；意味着科学社会主义在21世纪的中国焕发出强大生机活力，在世界上高高举起了中国特色社会主义伟大旗帜；意味着中国特色社会主义道路、理论、制度、文化不断发展，拓展了发展中国家走向现代化的途径，给世界上那些既希望加快发展又希望保持自身独立性的国家和民族提供了全新选择，为解决人类问题贡献了中国智慧和中国方案。",
+    "explanation": "答题要点按参考答案和课堂讲义整理。",
+    "source": "ccnu",
+    "difficulty": 3,
+    "outline": [],
+    "scoringPoints": []
+  },
+  {
+    "id": "dangshi-fill-001",
+    "section": "party-history",
+    "type": "fill",
+    "stem": "中国共产党领导全国各族人民，经过长期的反对____、____、____的革命战争，取得了新民主主义革命的胜利。",
+    "explanation": "新民主主义革命的三大敌人。",
+    "source": "tju",
+    "difficulty": 2,
+    "blanks": [
+      [
+        "帝国主义"
+      ],
+      [
+        "封建主义"
+      ],
+      [
+        "官僚资本主义"
+      ]
+    ]
+  },
+  {
+    "id": "dangshi-fill-002",
+    "section": "party-history",
+    "type": "fill",
+    "stem": "新时代十年的伟大变革，在党史、新中国史、改革开放史、____、中华民族发展史上具有里程碑意义。",
+    "explanation": "“五史”表述。",
+    "source": "tju",
+    "difficulty": 2,
+    "blanks": [
+      [
+        "社会主义发展史"
+      ]
+    ]
+  },
+  {
+    "id": "dangshi-fill-003",
+    "section": "party-history",
+    "type": "fill",
+    "stem": "《中共中央关于党的百年奋斗重大成就和历史经验的决议》是党的第____个历史决议。",
+    "explanation": "第三个历史决议。",
+    "source": "tju",
+    "difficulty": 2,
+    "blanks": [
+      [
+        "三"
+      ]
+    ]
+  },
+  {
+    "id": "dangshi-fill-004",
+    "section": "party-history",
+    "type": "fill",
+    "stem": "在习近平新时代中国特色社会主义思想指导下，中国共产党领导全国各族人民，统揽____、____、____、____，推动中国特色社会主义进入了新时代。",
+    "explanation": "“四个伟大”。",
+    "source": "tju",
+    "difficulty": 2,
+    "blanks": [
+      [
+        "伟大斗争"
+      ],
+      [
+        "伟大工程"
+      ],
+      [
+        "伟大事业"
+      ],
+      [
+        "伟大梦想"
+      ]
+    ]
+  },
+  {
+    "id": "dangshi-fill-005",
+    "section": "party-history",
+    "type": "fill",
+    "stem": "中国特色社会主义制度的最大优势是____，____是最高政治原则。",
+    "explanation": "党的领导和党中央集中统一领导。",
+    "source": "tju",
+    "difficulty": 2,
+    "blanks": [
+      [
+        "中国共产党领导"
+      ],
+      [
+        "坚持党中央集中统一领导"
+      ]
+    ]
+  },
+  {
+    "id": "dangshi-fill-006",
+    "section": "party-history",
+    "type": "fill",
+    "stem": "1935年1月召开的____，是党的历史上一个生死攸关的转折点。",
+    "explanation": "遵义会议的历史地位。",
+    "source": "class",
+    "difficulty": 2,
+    "blanks": [
+      [
+        "遵义会议"
+      ]
+    ]
+  },
+  {
+    "id": "tuan-single-001",
+    "section": "league-basics",
+    "type": "single",
+    "stem": "中国共青团成立的时间是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "1921 年"
+      },
+      {
+        "key": "B",
+        "text": "1923 年"
+      },
+      {
+        "key": "C",
+        "text": "1922年"
+      },
+      {
+        "key": "D",
+        "text": "1920 年"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "答案已按选项文本和课堂讲义核对。",
+    "source": "tju",
+    "difficulty": 2
+  },
+  {
+    "id": "tuan-single-002",
+    "section": "league-basics",
+    "type": "single",
+    "stem": "党的各级委员会要坚决支持共青团根据广大青年的特点和需要，生动活泼地、富于创造性地进行工作，充分发挥团的（ ）和联系广大青年的桥梁作用。",
+    "options": [
+      {
+        "key": "A",
+        "text": "主力军作用"
+      },
+      {
+        "key": "B",
+        "text": "先锋队作用"
+      },
+      {
+        "key": "C",
+        "text": "模范作用"
+      },
+      {
+        "key": "D",
+        "text": "突击队作用"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "答案已按选项文本和课堂讲义核对。",
+    "source": "tju",
+    "difficulty": 2
+  },
+  {
+    "id": "tuan-fill-001",
+    "section": "league-basics",
+    "type": "fill",
+    "stem": "共青团的全称是____。",
+    "explanation": "团章总则和团的全称。",
+    "source": "class",
+    "difficulty": 2,
+    "blanks": [
+      [
+        "中国共产主义青年团"
+      ]
+    ]
+  },
+  {
+    "id": "tuan-fill-002",
+    "section": "league-basics",
+    "type": "fill",
+    "stem": "年龄在____周岁以上、____周岁以下的中国青年，可以申请加入中国共产主义青年团。",
+    "explanation": "团章第一条规定的入团年龄。",
+    "source": "class",
+    "difficulty": 2,
+    "blanks": [
+      [
+        "14",
+        "十四"
+      ],
+      [
+        "28",
+        "二十八"
+      ]
+    ]
+  },
+  {
+    "id": "tuan-fill-003",
+    "section": "league-basics",
+    "type": "fill",
+    "stem": "团员加入共产党以后仍保留____；年满28周岁，没有在团内担任职务，不再保留团籍。",
+    "explanation": "团章第一条。",
+    "source": "class",
+    "difficulty": 2,
+    "blanks": [
+      [
+        "团籍"
+      ]
+    ]
+  },
+  {
+    "id": "tuan-fill-004",
+    "section": "league-basics",
+    "type": "fill",
+    "stem": "共青团是中国共产党领导的先进青年的____，是广大青年在实践中学习中国特色社会主义和共产主义的学校，是中国共产党的____和后备军。",
+    "explanation": "团章总则对共青团性质的表述。",
+    "source": "class",
+    "difficulty": 2,
+    "blanks": [
+      [
+        "群团组织"
+      ],
+      [
+        "助手"
+      ]
+    ]
+  },
+  {
+    "id": "tuan-fill-005",
+    "section": "league-basics",
+    "type": "fill",
+    "stem": "对团员的纪律处分有五种：警告、严重警告、撤销团内职务、____、开除团籍。",
+    "explanation": "团章第三十三条。",
+    "source": "class",
+    "difficulty": 2,
+    "blanks": [
+      [
+        "留团察看"
+      ]
+    ]
+  },
+  {
+    "id": "tuan-fill-006",
+    "section": "league-basics",
+    "type": "fill",
+    "stem": "中国共产主义青年团团歌是《____》。",
+    "explanation": "团章第三十九条。",
+    "source": "class",
+    "difficulty": 2,
+    "blanks": [
+      [
+        "光荣啊，中国共青团"
+      ]
+    ]
+  },
+  {
+    "id": "tuan-single-003",
+    "section": "league-basics",
+    "type": "single",
+    "stem": "中国共产主义青年团的性质是（ ）。",
+    "explanation": "团章总则。",
+    "source": "class",
+    "difficulty": 2,
+    "options": [
+      {
+        "key": "A",
+        "text": "中国共产党领导的先进青年的群团组织，是党的助手和后备军"
+      },
+      {
+        "key": "B",
+        "text": "中国共产党领导的国家机关"
+      },
+      {
+        "key": "C",
+        "text": "独立于政党之外的一般社会团体"
+      },
+      {
+        "key": "D",
+        "text": "由企业事业单位管理的群众组织"
+      }
+    ],
+    "answer": [
+      "A"
+    ]
+  },
+  {
+    "id": "tuan-single-004",
+    "section": "league-basics",
+    "type": "single",
+    "stem": "申请入团的青年应有几名团员作介绍人？",
+    "explanation": "团章第四条规定两名团员作介绍人。",
+    "source": "class",
+    "difficulty": 2,
+    "options": [
+      {
+        "key": "A",
+        "text": "一名"
+      },
+      {
+        "key": "B",
+        "text": "两名"
+      },
+      {
+        "key": "C",
+        "text": "三名"
+      },
+      {
+        "key": "D",
+        "text": "四名"
+      }
+    ],
+    "answer": [
+      "B"
+    ]
+  },
+  {
+    "id": "tuan-single-005",
+    "section": "league-basics",
+    "type": "single",
+    "stem": "团员年满多少周岁，没有担任团内职务，应该办理离团手续？",
+    "explanation": "团章第一条规定28周岁。",
+    "source": "class",
+    "difficulty": 2,
+    "options": [
+      {
+        "key": "A",
+        "text": "25周岁"
+      },
+      {
+        "key": "B",
+        "text": "26周岁"
+      },
+      {
+        "key": "C",
+        "text": "28周岁"
+      },
+      {
+        "key": "D",
+        "text": "30周岁"
+      }
+    ],
+    "answer": [
+      "C"
+    ]
+  },
+  {
+    "id": "tuan-single-006",
+    "section": "league-basics",
+    "type": "single",
+    "stem": "被批准入团的青年，从什么时候起取得团籍？",
+    "explanation": "团章第四条规定，从支部大会通过之日起取得团籍。",
+    "source": "class",
+    "difficulty": 2,
+    "options": [
+      {
+        "key": "A",
+        "text": "递交入团申请书之日"
+      },
+      {
+        "key": "B",
+        "text": "支部大会通过之日"
+      },
+      {
+        "key": "C",
+        "text": "上级委员会批准之日"
+      },
+      {
+        "key": "D",
+        "text": "入团宣誓之日"
+      }
+    ],
+    "answer": [
+      "B"
+    ]
+  },
+  {
+    "id": "tuan-single-007",
+    "section": "league-basics",
+    "type": "single",
+    "stem": "团章规定团员必须履行的义务和享有的权利各有几项？",
+    "explanation": "团章第二条、第三条。",
+    "source": "class",
+    "difficulty": 2,
+    "options": [
+      {
+        "key": "A",
+        "text": "义务6项、权利6项"
+      },
+      {
+        "key": "B",
+        "text": "义务8项、权利8项"
+      },
+      {
+        "key": "C",
+        "text": "义务6项、权利8项"
+      },
+      {
+        "key": "D",
+        "text": "义务8项、权利6项"
+      }
+    ],
+    "answer": [
+      "A"
+    ]
+  },
+  {
+    "id": "tuan-single-008",
+    "section": "league-basics",
+    "type": "single",
+    "stem": "团旗左上角黄色五角星周围环绕黄色圆圈，象征（ ）。",
+    "explanation": "团章第三十七条。",
+    "source": "class",
+    "difficulty": 2,
+    "options": [
+      {
+        "key": "A",
+        "text": "中国青年一代紧密团结在中国共产党周围"
+      },
+      {
+        "key": "B",
+        "text": "革命胜利"
+      },
+      {
+        "key": "C",
+        "text": "工农联盟"
+      },
+      {
+        "key": "D",
+        "text": "各民族大团结"
+      }
+    ],
+    "answer": [
+      "A"
+    ]
+  },
+  {
+    "id": "tuan-multi-001",
+    "section": "league-basics",
+    "type": "multiple",
+    "stem": "根据团章，团员必须履行的义务包括（ ）。",
+    "explanation": "团章第二条团员义务。",
+    "source": "class",
+    "difficulty": 2,
+    "options": [
+      {
+        "key": "A",
+        "text": "学习党的历史，学习团的基本知识，学习科学、文化、法律和业务知识"
+      },
+      {
+        "key": "B",
+        "text": "宣传、执行党的基本路线和各项方针政策，在学习、劳动、工作及其他社会活动中起模范作用"
+      },
+      {
+        "key": "C",
+        "text": "自觉遵守国家的法律法规和团的纪律，执行团的决议"
+      },
+      {
+        "key": "D",
+        "text": "接受国防教育，增强国防意识，积极履行保卫祖国的义务"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ]
+  },
+  {
+    "id": "tuan-multi-002",
+    "section": "league-basics",
+    "type": "multiple",
+    "stem": "根据团章，团员享有的权利包括（ ）。",
+    "explanation": "团章第三条团员权利。",
+    "source": "class",
+    "difficulty": 2,
+    "options": [
+      {
+        "key": "A",
+        "text": "参加团的有关会议和团组织开展的各类活动，接受团组织的教育和培训"
+      },
+      {
+        "key": "B",
+        "text": "在团内有选举权、被选举权和表决权"
+      },
+      {
+        "key": "C",
+        "text": "对团的工作提出建议，监督、批评团的领导机关和团的工作人员"
+      },
+      {
+        "key": "D",
+        "text": "向团的任何一级组织直至中央委员会提出请求、申诉和控告"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ]
+  },
+  {
+    "id": "tuan-multi-003",
+    "section": "league-basics",
+    "type": "multiple",
+    "stem": "关于团旗、团徽、团歌，下列说法正确的有（ ）。",
+    "explanation": "团章第八章。",
+    "source": "class",
+    "difficulty": 2,
+    "options": [
+      {
+        "key": "A",
+        "text": "团旗旗面为红色，象征革命胜利"
+      },
+      {
+        "key": "B",
+        "text": "团徽内容为团旗、齿轮、麦穗、初升的太阳及其光芒，写有“中国共青团”五字的绶带"
+      },
+      {
+        "key": "C",
+        "text": "团歌为《光荣啊，中国共青团》"
+      },
+      {
+        "key": "D",
+        "text": "团旗、团徽、团歌是团的象征和标志"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ]
+  },
+  {
+    "id": "tuan-multi-004",
+    "section": "league-basics",
+    "type": "multiple",
+    "stem": "关于党和共青团的关系，下列说法正确的有（ ）。",
+    "explanation": "团章总则。",
+    "source": "class",
+    "difficulty": 2,
+    "options": [
+      {
+        "key": "A",
+        "text": "共青团是中国共产党领导的先进青年的群团组织"
+      },
+      {
+        "key": "B",
+        "text": "共青团是中国共产党的助手和后备军"
+      },
+      {
+        "key": "C",
+        "text": "共青团中央委员会受中国共产党中央委员会领导"
+      },
+      {
+        "key": "D",
+        "text": "团的地方组织和基层组织受同级党的委员会领导，同时受团的上级组织领导"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ]
+  },
+  {
+    "id": "tuan-short-001",
+    "section": "league-basics",
+    "type": "short",
+    "stem": "简述党和共青团的关系。",
+    "explanation": "按课堂讲义整理。",
+    "source": "class",
+    "difficulty": 2,
+    "referenceAnswer": "共青团是中国共产党领导的先进青年的群团组织，是广大青年在实践中学习中国特色社会主义和共产主义的学校，是中国共产党的助手和后备军。共青团中央委员会受中国共产党中央委员会领导；团的地方组织和基层组织受同级党的委员会领导，同时受团的上级组织领导。共青团受中国共产党的委托领导中国少年先锋队的工作。",
+    "keyPoints": [
+      "助手和后备军",
+      "党中央委员会领导",
+      "同级党委领导",
+      "上级组织领导",
+      "领导少先队"
+    ]
+  },
+  {
+    "id": "tuan-short-002",
+    "section": "league-basics",
+    "type": "short",
+    "stem": "简述入团条件和入团程序。",
+    "explanation": "按课堂讲义整理。",
+    "source": "class",
+    "difficulty": 2,
+    "referenceAnswer": "年龄在14周岁以上、28周岁以下的中国青年，承认团的章程，愿意参加团的一个组织并在其中积极工作、执行团的决议和按期交纳团费的，可以申请加入。发展团员须把政治标准放在首位：申请入团的青年应有两名团员作介绍人；向支部委员会提出申请，填写入团志愿书；经支部大会讨论通过和上级委员会批准；从支部大会通过之日起取得团籍。",
+    "keyPoints": [
+      "14至28周岁",
+      "承认团章",
+      "两名团员介绍人",
+      "入团志愿书",
+      "支部大会通过",
+      "上级委员会批准",
+      "支部大会通过之日"
+    ]
+  },
+  {
+    "id": "tuan-short-003",
+    "section": "league-basics",
+    "type": "short",
+    "stem": "简述团员的六项义务。",
+    "explanation": "按课堂讲义整理。",
+    "source": "class",
+    "difficulty": 2,
+    "referenceAnswer": "一是学习马克思列宁主义、毛泽东思想、邓小平理论、“三个代表”重要思想、科学发展观、习近平新时代中国特色社会主义思想，学习党的历史、团的基本知识和科学文化法律业务知识；二是增强“四个意识”、坚定“四个自信”、做到“两个维护”，执行党的基本路线和方针政策，起模范作用；三是遵守国家法律法规和团的纪律，执行团的决议，参加志愿服务，维护国家和人民利益；四是接受国防教育，增强国防意识，履行保卫祖国的义务；五是虚心向人民群众学习，热心帮助青年进步，反映青年意见和要求；六是开展批评和自我批评，维护团结。",
+    "keyPoints": [
+      "学习",
+      "模范作用",
+      "遵纪守法",
+      "国防教育",
+      "联系青年",
+      "批评和自我批评"
+    ]
+  },
+  {
+    "id": "tuan-short-004",
+    "section": "league-basics",
+    "type": "short",
+    "stem": "团的组织原则是什么？团员的纪律处分有哪五种？",
+    "explanation": "按课堂讲义整理。",
+    "source": "class",
+    "difficulty": 2,
+    "referenceAnswer": "共青团按照民主集中制组织起来，基本原则包括团员个人服从组织、少数服从多数、下级组织服从上级组织。对团员的纪律处分有五种：警告、严重警告、撤销团内职务、留团察看、开除团籍。留团察看的时间为六个月或一年。",
+    "keyPoints": [
+      "民主集中制",
+      "团员个人服从组织",
+      "少数服从多数",
+      "下级服从上级",
+      "五种处分",
+      "六个月或一年"
+    ]
+  },
+  {
+    "id": "tuan-essay-001",
+    "section": "league-basics",
+    "type": "essay",
+    "stem": "结合共青团的性质，谈谈共青团怎样发挥党的助手和后备军作用。",
+    "explanation": "按课堂讲义整理。",
+    "source": "class",
+    "difficulty": 2,
+    "outline": [
+      "点明共青团的性质和助手、后备军定位。",
+      "从思想政治引领、组织动员青年、服务青年、推优入党、从严治团五方面展开。",
+      "每个方面写一至两条具体做法。"
+    ],
+    "scoringPoints": [
+      "共青团性质表述准确",
+      "助手和后备军定位",
+      "思想政治引领",
+      "组织动员青年",
+      "服务青年",
+      "推优入党",
+      "从严治团"
+    ],
+    "referenceAnswer": "共青团是中国共产党领导的先进青年的群团组织，是广大青年在实践中学习中国特色社会主义和共产主义的学校，是党的助手和后备军。发挥助手和后备军作用，要坚持党的领导，加强青年思想政治引领；组织动员青年在学习、工作和社会实践中发挥生力军和突击队作用；坚持服务青年，反映青年意见和要求；做好推优入党工作，为党输送新鲜血液；坚持从严治团，加强团员教育管理。"
+  },
+  {
+    "id": "tuan-essay-002",
+    "section": "league-basics",
+    "type": "essay",
+    "stem": "结合入团条件和团员义务，谈谈新时代团员如何发挥模范作用。",
+    "explanation": "按课堂讲义整理。",
+    "source": "class",
+    "difficulty": 2,
+    "outline": [
+      "先写入团条件和团员义务的总体要求。",
+      "从学习理论、练就本领、遵纪守法、志愿服务、国防教育、联系青年、批评团结中选三至四点展开。",
+      "结合校园学习和社会实践写具体行动。"
+    ],
+    "scoringPoints": [
+      "入团条件",
+      "团员义务",
+      "学习理论与专业知识",
+      "志愿服务",
+      "联系青年",
+      "具体行动"
+    ],
+    "referenceAnswer": "新时代团员应当按照团章规定的入团条件和六项义务要求自己，坚持学习党的理论和团的基本知识，练就过硬本领；宣传执行党的路线方针政策，在学习工作中起模范作用；遵守法律法规和团的纪律，参加志愿服务；接受国防教育；密切联系青年，热心帮助青年进步；开展批评和自我批评，维护团结，以实际行动发挥模范作用。"
+  },
+  {
+    "id": "changzheng-single-001",
+    "section": "long-march",
+    "type": "single",
+    "stem": "红军长征主要是由于（）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "“左”倾错误严重泛滥"
+      },
+      {
+        "key": "B",
+        "text": "第五次反“围剿”的失利"
+      },
+      {
+        "key": "C",
+        "text": "革命形势发展的需要"
+      },
+      {
+        "key": "D",
+        "text": "日本大局侵略北方"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "答案已按选项文本和课堂讲义核对。",
+    "source": "tju",
+    "difficulty": 2
+  },
+  {
+    "id": "changzheng-multi-001",
+    "section": "long-march",
+    "type": "multiple",
+    "stem": "红军长征途中经过的主要江河有（）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "金沙江"
+      },
+      {
+        "key": "B",
+        "text": "湘江"
+      },
+      {
+        "key": "C",
+        "text": "乌江"
+      },
+      {
+        "key": "D",
+        "text": "赤水河"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "答案已按选项文本和课堂讲义核对。",
+    "source": "tju",
+    "difficulty": 2
+  },
+  {
+    "id": "changzheng-fill-001",
+    "section": "long-march",
+    "type": "fill",
+    "stem": "长征的直接原因是____失败。",
+    "explanation": "第五次反“围剿”失败。",
+    "source": "class",
+    "difficulty": 2,
+    "blanks": [
+      [
+        "第五次反“围剿”",
+        "第五次反围剿"
+      ]
+    ]
+  },
+  {
+    "id": "changzheng-fill-002",
+    "section": "long-march",
+    "type": "fill",
+    "stem": "1935年1月15日至17日召开的____，是党的历史上一个生死攸关的转折点。",
+    "explanation": "遵义会议。",
+    "source": "class",
+    "difficulty": 2,
+    "blanks": [
+      [
+        "遵义会议"
+      ]
+    ]
+  },
+  {
+    "id": "changzheng-fill-003",
+    "section": "long-march",
+    "type": "fill",
+    "stem": "中央红军出发时约____人，湘江战役后锐减至____多人。",
+    "explanation": "核验版采用的权威数字。",
+    "source": "class",
+    "difficulty": 2,
+    "blanks": [
+      [
+        "8.6万",
+        "8.6万余人"
+      ],
+      [
+        "3万",
+        "3万多"
+      ]
+    ]
+  },
+  {
+    "id": "changzheng-fill-004",
+    "section": "long-march",
+    "type": "fill",
+    "stem": "1935年10月19日，中央红军到达陕北____，中央红军长征胜利结束。",
+    "explanation": "吴起镇会师。",
+    "source": "class",
+    "difficulty": 2,
+    "blanks": [
+      [
+        "吴起镇"
+      ]
+    ]
+  },
+  {
+    "id": "changzheng-fill-005",
+    "section": "long-march",
+    "type": "fill",
+    "stem": "1936年10月，____会师，红军长征胜利结束。",
+    "explanation": "三大主力红军会师。",
+    "source": "class",
+    "difficulty": 2,
+    "blanks": [
+      [
+        "三大主力红军"
+      ]
+    ]
+  },
+  {
+    "id": "changzheng-fill-006",
+    "section": "long-march",
+    "type": "fill",
+    "stem": "长征精神的五个方面可概括为利益、____、求实、团结、____。",
+    "explanation": "记忆口诀。",
+    "source": "class",
+    "difficulty": 2,
+    "blanks": [
+      [
+        "牺牲"
+      ],
+      [
+        "人民"
+      ]
+    ]
+  },
+  {
+    "id": "changzheng-single-002",
+    "section": "long-march",
+    "type": "single",
+    "stem": "遵义会议集中解决的是当时具有决定意义的（ ）问题。",
+    "explanation": "遵义会议主要任务。",
+    "source": "class",
+    "difficulty": 2,
+    "options": [
+      {
+        "key": "A",
+        "text": "政治和思想"
+      },
+      {
+        "key": "B",
+        "text": "军事和组织"
+      },
+      {
+        "key": "C",
+        "text": "经济和外交"
+      },
+      {
+        "key": "D",
+        "text": "文化和教育"
+      }
+    ],
+    "answer": [
+      "B"
+    ]
+  },
+  {
+    "id": "changzheng-single-003",
+    "section": "long-march",
+    "type": "single",
+    "stem": "长征精神中“坚持独立自主、实事求是，一切从实际出发”对应的关键词是（ ）。",
+    "explanation": "长征精神记忆口诀：利益、牺牲、求实、团结、人民。",
+    "source": "class",
+    "difficulty": 2,
+    "options": [
+      {
+        "key": "A",
+        "text": "利益"
+      },
+      {
+        "key": "B",
+        "text": "牺牲"
+      },
+      {
+        "key": "C",
+        "text": "求实"
+      },
+      {
+        "key": "D",
+        "text": "团结"
+      }
+    ],
+    "answer": [
+      "C"
+    ]
+  },
+  {
+    "id": "changzheng-single-004",
+    "section": "long-march",
+    "type": "single",
+    "stem": "中央红军长征胜利结束的标志是（ ）。",
+    "explanation": "中央红军到达吴起镇；三大主力会师在1936年10月。",
+    "source": "class",
+    "difficulty": 2,
+    "options": [
+      {
+        "key": "A",
+        "text": "1935年1月遵义会议召开"
+      },
+      {
+        "key": "B",
+        "text": "1935年5月巧渡金沙江"
+      },
+      {
+        "key": "C",
+        "text": "1935年10月19日到达陕北吴起镇"
+      },
+      {
+        "key": "D",
+        "text": "1936年10月三大主力红军会师"
+      }
+    ],
+    "answer": [
+      "C"
+    ]
+  },
+  {
+    "id": "changzheng-single-005",
+    "section": "long-march",
+    "type": "single",
+    "stem": "红军三大主力会师的时间是（ ）。",
+    "explanation": "1936年10月三大主力红军会师。",
+    "source": "class",
+    "difficulty": 2,
+    "options": [
+      {
+        "key": "A",
+        "text": "1934年10月"
+      },
+      {
+        "key": "B",
+        "text": "1935年1月"
+      },
+      {
+        "key": "C",
+        "text": "1935年10月"
+      },
+      {
+        "key": "D",
+        "text": "1936年10月"
+      }
+    ],
+    "answer": [
+      "D"
+    ]
+  },
+  {
+    "id": "changzheng-single-006",
+    "section": "long-march",
+    "type": "single",
+    "stem": "毛泽东把长征称为“宣言书、宣传队、播种机”，其中“播种机”是指（ ）。",
+    "explanation": "“播种机”的含义。",
+    "source": "class",
+    "difficulty": 2,
+    "options": [
+      {
+        "key": "A",
+        "text": "宣告红军和革命事业的存在与胜利前景"
+      },
+      {
+        "key": "B",
+        "text": "沿途宣传党的主张"
+      },
+      {
+        "key": "C",
+        "text": "在群众中传播革命思想，播下革命种子"
+      },
+      {
+        "key": "D",
+        "text": "保存党和红军的骨干力量"
+      }
+    ],
+    "answer": [
+      "C"
+    ]
+  },
+  {
+    "id": "changzheng-single-007",
+    "section": "long-march",
+    "type": "single",
+    "stem": "四渡赤水的主要军事价值是（ ）。",
+    "explanation": "课堂概括的四渡赤水军事价值。",
+    "source": "class",
+    "difficulty": 2,
+    "options": [
+      {
+        "key": "A",
+        "text": "调动敌人、掌握主动、保存力量"
+      },
+      {
+        "key": "B",
+        "text": "建立抗日民族统一战线"
+      },
+      {
+        "key": "C",
+        "text": "确立毛泽东思想为党的指导思想"
+      },
+      {
+        "key": "D",
+        "text": "实现三大主力红军会师"
+      }
+    ],
+    "answer": [
+      "A"
+    ]
+  },
+  {
+    "id": "changzheng-single-008",
+    "section": "long-march",
+    "type": "single",
+    "stem": "长征胜利使中国革命（ ）。",
+    "explanation": "长征胜利的意义之一。",
+    "source": "class",
+    "difficulty": 2,
+    "options": [
+      {
+        "key": "A",
+        "text": "转危为安"
+      },
+      {
+        "key": "B",
+        "text": "进入改革开放新时期"
+      },
+      {
+        "key": "C",
+        "text": "完成社会主义改造"
+      },
+      {
+        "key": "D",
+        "text": "进入新时代"
+      }
+    ],
+    "answer": [
+      "A"
+    ]
+  },
+  {
+    "id": "changzheng-multi-002",
+    "section": "long-march",
+    "type": "multiple",
+    "stem": "长征胜利的原因包括（ ）。",
+    "explanation": "长征胜利的原因。",
+    "source": "class",
+    "difficulty": 2,
+    "options": [
+      {
+        "key": "A",
+        "text": "党的正确领导和党中央集中统一领导"
+      },
+      {
+        "key": "B",
+        "text": "坚持实事求是，一切从实际出发"
+      },
+      {
+        "key": "C",
+        "text": "全党全军顾全大局、严守纪律、团结统一"
+      },
+      {
+        "key": "D",
+        "text": "人民群众的支持和坚定的理想信念"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ]
+  },
+  {
+    "id": "changzheng-multi-003",
+    "section": "long-march",
+    "type": "multiple",
+    "stem": "遵义会议的历史意义包括（ ）。",
+    "explanation": "遵义会议的历史意义。",
+    "source": "class",
+    "difficulty": 2,
+    "options": [
+      {
+        "key": "A",
+        "text": "在极端危急的历史关头挽救了党、挽救了红军、挽救了中国革命"
+      },
+      {
+        "key": "B",
+        "text": "是党的历史上一个生死攸关的转折点"
+      },
+      {
+        "key": "C",
+        "text": "开启了党独立自主解决中国革命实际问题的新阶段"
+      },
+      {
+        "key": "D",
+        "text": "开始确立以毛泽东为主要代表的马克思主义正确路线在党中央的领导地位"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ]
+  },
+  {
+    "id": "changzheng-multi-004",
+    "section": "long-march",
+    "type": "multiple",
+    "stem": "下列属于伟大长征精神内容的有（ ）。",
+    "explanation": "长征精神五个方面。",
+    "source": "class",
+    "difficulty": 2,
+    "options": [
+      {
+        "key": "A",
+        "text": "把全国人民和中华民族的根本利益看得高于一切，坚定革命理想和信念"
+      },
+      {
+        "key": "B",
+        "text": "为了救国救民，不怕任何艰难险阻，不惜付出一切牺牲"
+      },
+      {
+        "key": "C",
+        "text": "坚持独立自主、实事求是，一切从实际出发"
+      },
+      {
+        "key": "D",
+        "text": "顾全大局、严守纪律、紧密团结，紧紧依靠人民群众"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ]
+  },
+  {
+    "id": "changzheng-multi-005",
+    "section": "long-march",
+    "type": "multiple",
+    "stem": "下列人物与事件对应正确的有（ ）。",
+    "explanation": "长征重要人物与事件。",
+    "source": "class",
+    "difficulty": 2,
+    "options": [
+      {
+        "key": "A",
+        "text": "陈树湘：红34师师长，湘江战役中英勇牺牲"
+      },
+      {
+        "key": "B",
+        "text": "彝海结盟：刘伯承与彝族首领小叶丹结盟"
+      },
+      {
+        "key": "C",
+        "text": "飞夺泸定桥：红军长征中的重要战斗行动"
+      },
+      {
+        "key": "D",
+        "text": "巧渡金沙江：红军跳出敌军包围圈"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ]
+  },
+  {
+    "id": "changzheng-short-001",
+    "section": "long-march",
+    "type": "short",
+    "stem": "简述遵义会议的主要内容和历史意义。",
+    "explanation": "按课堂讲义整理。",
+    "source": "class",
+    "difficulty": 2,
+    "referenceAnswer": "遵义会议于1935年1月15日至17日在贵州遵义召开，是中共中央政治局扩大会议，集中解决当时具有决定意义的军事和组织问题。主要内容：批评博古、李德在军事指挥上的错误；总结第五次反“围剿”失败和长征初期军事指挥的经验教训；增选毛泽东为中央政治局常委；会后由张闻天代替博古在党内负总责；随后形成毛泽东、周恩来、王稼祥组成的军事指挥小组。历史意义：在极端危急的历史关头挽救了党、挽救了红军、挽救了中国革命；是党的历史上一个生死攸关的转折点；开启了党独立自主解决中国革命实际问题的新阶段；开始确立以毛泽东为主要代表的马克思主义正确路线在党中央的领导地位；开始形成以毛泽东为核心的第一代中央领导集体。",
+    "keyPoints": [
+      "1935年1月15日至17日",
+      "军事和组织问题",
+      "增选毛泽东为中央政治局常委",
+      "张闻天负总责",
+      "三人军事指挥小组",
+      "生死攸关的转折点",
+      "独立自主",
+      "第一代中央领导集体"
+    ]
+  },
+  {
+    "id": "changzheng-short-002",
+    "section": "long-march",
+    "type": "short",
+    "stem": "简述伟大长征精神的五个方面。",
+    "explanation": "按课堂讲义整理。",
+    "source": "class",
+    "difficulty": 2,
+    "referenceAnswer": "一是把全国人民和中华民族的根本利益看得高于一切，坚定革命理想和信念，坚信正义事业必然胜利；二是为了救国救民，不怕任何艰难险阻，不惜付出一切牺牲；三是坚持独立自主、实事求是，一切从实际出发；四是顾全大局、严守纪律、紧密团结；五是紧紧依靠人民群众，同人民群众生死相依、患难与共、艰苦奋斗。",
+    "keyPoints": [
+      "利益",
+      "牺牲",
+      "求实",
+      "团结",
+      "人民"
+    ]
+  },
+  {
+    "id": "changzheng-short-003",
+    "section": "long-march",
+    "type": "short",
+    "stem": "简述长征胜利的原因和意义。",
+    "explanation": "按课堂讲义整理。",
+    "source": "class",
+    "difficulty": 2,
+    "referenceAnswer": "原因：党的正确领导和党中央集中统一领导；坚持实事求是，一切从实际出发；全党全军顾全大局、严守纪律、团结统一；采取灵活机动的战略战术；人民群众的支持；坚定的理想信念和不怕牺牲的革命精神。意义：粉碎了敌人消灭红军的企图；保存和锻炼了党和红军的骨干力量；使中国革命转危为安；为抗日战争和中国革命事业的发展创造了条件；铸就了伟大的长征精神。",
+    "keyPoints": [
+      "党的领导",
+      "实事求是",
+      "团结纪律",
+      "灵活战术",
+      "群众支持",
+      "理想信念",
+      "转危为安",
+      "长征精神"
+    ]
+  },
+  {
+    "id": "changzheng-short-004",
+    "section": "long-march",
+    "type": "short",
+    "stem": "四渡赤水为什么具有重要军事意义？",
+    "explanation": "按课堂讲义整理。",
+    "source": "class",
+    "difficulty": 2,
+    "referenceAnswer": "四渡赤水是中央红军长征中的重要军事行动，体现了灵活机动的战略战术。红军根据敌我态势灵活调整行动方向，通过反复机动调动敌军，避免与优势敌军进行不利的正面决战，由被动逐步转向主动，为巧渡金沙江创造了条件。",
+    "keyPoints": [
+      "灵活机动",
+      "调动敌人",
+      "掌握主动",
+      "保存力量",
+      "巧渡金沙江"
+    ]
+  },
+  {
+    "id": "changzheng-essay-001",
+    "section": "long-march",
+    "type": "essay",
+    "stem": "新时代青年如何弘扬伟大长征精神？",
+    "explanation": "按课堂讲义整理。",
+    "source": "class",
+    "difficulty": 2,
+    "outline": [
+      "写出长征精神五个方面的核心内容。",
+      "结合学习实际，说明如何坚持实事求是、克服困难。",
+      "结合集体生活和社会实践，说明如何团结同学、服务群众。",
+      "写明自身不足和改进计划，不编造已参加的活动。"
+    ],
+    "scoringPoints": [
+      "长征精神五个方面",
+      "理想信念",
+      "实事求是",
+      "团结纪律",
+      "依靠群众",
+      "结合自身实际"
+    ],
+    "referenceAnswer": "弘扬伟大长征精神，要坚定理想信念，把个人成长融入国家发展；在学习中坚持实事求是，遇到困难不退缩；在集体中顾全大局、严守纪律、团结同学；在社会实践中依靠群众、服务群众，从身边小事做起，并针对自身不足提出改进计划。"
+  },
+  {
+    "id": "changzheng-essay-002",
+    "section": "long-march",
+    "type": "essay",
+    "stem": "结合遵义会议，谈谈中国共产党独立自主解决中国革命实际问题的重要意义。",
+    "explanation": "按课堂讲义整理。",
+    "source": "class",
+    "difficulty": 2,
+    "outline": [
+      "简述遵义会议的时间、内容和历史地位。",
+      "说明遵义会议开启了党独立自主解决中国革命实际问题的新阶段。",
+      "联系实际，说明坚持独立自主、实事求是的重要性。"
+    ],
+    "scoringPoints": [
+      "遵义会议内容",
+      "生死攸关的转折点",
+      "独立自主",
+      "实事求是",
+      "结合实际"
+    ],
+    "referenceAnswer": "遵义会议集中解决了当时具有决定意义的军事和组织问题，开始确立以毛泽东为主要代表的马克思主义正确路线在党中央的领导地位，开启了党独立自主解决中国革命实际问题的新阶段。这启示我们，解决中国的问题必须坚持独立自主、实事求是，把理论和实际结合起来。"
+  },
+  {
+    "id": "wuzhong-fill-001",
+    "section": "plenum",
+    "type": "fill",
+    "stem": "经过不懈努力，党找到了____这一跳出治乱兴衰历史周期率的第二个答案。",
+    "explanation": "第二个答案是自我革命。",
+    "source": "class",
+    "difficulty": 2,
+    "blanks": [
+      [
+        "自我革命"
+      ]
+    ]
+  },
+  {
+    "id": "wuzhong-fill-002",
+    "section": "plenum",
+    "type": "fill",
+    "stem": "“三不腐”指____、____、____。",
+    "explanation": "一体推进不敢腐、不能腐、不想腐。",
+    "source": "class",
+    "difficulty": 2,
+    "blanks": [
+      [
+        "不敢腐"
+      ],
+      [
+        "不能腐"
+      ],
+      [
+        "不想腐"
+      ]
+    ]
+  },
+  {
+    "id": "wuzhong-fill-003",
+    "section": "plenum",
+    "type": "fill",
+    "stem": "“四自能力”指自我净化、自我完善、____、____。",
+    "explanation": "四个自我。",
+    "source": "class",
+    "difficulty": 2,
+    "blanks": [
+      [
+        "自我革新"
+      ],
+      [
+        "自我提高"
+      ]
+    ]
+  },
+  {
+    "id": "wuzhong-fill-004",
+    "section": "plenum",
+    "type": "fill",
+    "stem": "“两个伟大革命”指党领导人民进行____和领导全党进行____。",
+    "explanation": "两个伟大革命。",
+    "source": "class",
+    "difficulty": 2,
+    "blanks": [
+      [
+        "伟大的社会革命"
+      ],
+      [
+        "伟大的自我革命"
+      ]
+    ]
+  },
+  {
+    "id": "wuzhong-fill-005",
+    "section": "plenum",
+    "type": "fill",
+    "stem": "党的二十届五中全会于2026年10月26日至29日在____举行，主题是持之以恒推进____。",
+    "explanation": "全会基本情况和主题。",
+    "source": "class",
+    "difficulty": 2,
+    "blanks": [
+      [
+        "北京"
+      ],
+      [
+        "全面从严治党"
+      ]
+    ]
+  },
+  {
+    "id": "wuzhong-fill-006",
+    "section": "plenum",
+    "type": "fill",
+    "stem": "持之以恒推进全面从严治党必须坚持七条原则：坚持服务使命任务、坚持以党的政治建设为统领、坚持全面从严、坚持问题导向、坚持____、坚持以上率下、坚持依规治党。",
+    "explanation": "七条原则。",
+    "source": "class",
+    "difficulty": 2,
+    "blanks": [
+      [
+        "守正创新"
+      ]
+    ]
+  },
+  {
+    "id": "wuzhong-single-001",
+    "section": "plenum",
+    "type": "single",
+    "stem": "党的二十届五中全会的主题是（ ）。",
+    "explanation": "全会主题。",
+    "source": "class",
+    "difficulty": 2,
+    "options": [
+      {
+        "key": "A",
+        "text": "持之以恒推进全面从严治党"
+      },
+      {
+        "key": "B",
+        "text": "全面深化改革"
+      },
+      {
+        "key": "C",
+        "text": "推动高质量发展"
+      },
+      {
+        "key": "D",
+        "text": "全面推进乡村振兴"
+      }
+    ],
+    "answer": [
+      "A"
+    ]
+  },
+  {
+    "id": "wuzhong-single-002",
+    "section": "plenum",
+    "type": "single",
+    "stem": "党的二十届五中全会审议通过的文件是（ ）。",
+    "explanation": "全会审议通过的决定。",
+    "source": "class",
+    "difficulty": 2,
+    "options": [
+      {
+        "key": "A",
+        "text": "《中共中央关于进一步全面深化改革、推进中国式现代化的决定》"
+      },
+      {
+        "key": "B",
+        "text": "《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》"
+      },
+      {
+        "key": "C",
+        "text": "《中共中央关于制定国民经济和社会发展第十五个五年规划的建议》"
+      },
+      {
+        "key": "D",
+        "text": "《中共中央关于党的百年奋斗重大成就和历史经验的决议》"
+      }
+    ],
+    "answer": [
+      "B"
+    ]
+  },
+  {
+    "id": "wuzhong-single-003",
+    "section": "plenum",
+    "type": "single",
+    "stem": "全会部署的重点任务共有（ ）项。",
+    "explanation": "重点任务是九项，不是七项。",
+    "source": "class",
+    "difficulty": 2,
+    "options": [
+      {
+        "key": "A",
+        "text": "五项"
+      },
+      {
+        "key": "B",
+        "text": "七项"
+      },
+      {
+        "key": "C",
+        "text": "八项"
+      },
+      {
+        "key": "D",
+        "text": "九项"
+      }
+    ],
+    "answer": [
+      "D"
+    ]
+  },
+  {
+    "id": "wuzhong-single-004",
+    "section": "plenum",
+    "type": "single",
+    "stem": "下列属于“四个力”的是（ ）。",
+    "explanation": "四个力：政治领导力、思想引领力、群众组织力、社会号召力。",
+    "source": "class",
+    "difficulty": 2,
+    "options": [
+      {
+        "key": "A",
+        "text": "政治领导力"
+      },
+      {
+        "key": "B",
+        "text": "改革创新力"
+      },
+      {
+        "key": "C",
+        "text": "国际影响力"
+      },
+      {
+        "key": "D",
+        "text": "风险防控力"
+      }
+    ],
+    "answer": [
+      "A"
+    ]
+  },
+  {
+    "id": "wuzhong-single-005",
+    "section": "plenum",
+    "type": "single",
+    "stem": "跳出历史周期率的第二个答案是（ ）。",
+    "explanation": "第一个答案是让人民来监督政府，第二个答案是自我革命。",
+    "source": "class",
+    "difficulty": 2,
+    "options": [
+      {
+        "key": "A",
+        "text": "让人民来监督政府"
+      },
+      {
+        "key": "B",
+        "text": "自我革命"
+      },
+      {
+        "key": "C",
+        "text": "全面从严治党"
+      },
+      {
+        "key": "D",
+        "text": "依法治国"
+      }
+    ],
+    "answer": [
+      "B"
+    ]
+  },
+  {
+    "id": "wuzhong-single-006",
+    "section": "plenum",
+    "type": "single",
+    "stem": "下列属于“四种危险”的是（ ）。",
+    "explanation": "四种危险：精神懈怠、能力不足、脱离群众、消极腐败。",
+    "source": "class",
+    "difficulty": 2,
+    "options": [
+      {
+        "key": "A",
+        "text": "消极腐败危险"
+      },
+      {
+        "key": "B",
+        "text": "市场经济考验"
+      },
+      {
+        "key": "C",
+        "text": "外部环境考验"
+      },
+      {
+        "key": "D",
+        "text": "改革开放考验"
+      }
+    ],
+    "answer": [
+      "A"
+    ]
+  },
+  {
+    "id": "wuzhong-single-007",
+    "section": "plenum",
+    "type": "single",
+    "stem": "全面从严治党是确保不忘初心、牢记使命的（ ）。",
+    "explanation": "考纲表述：全面从严治党是确保不忘初心、牢记使命的根本保障。",
+    "source": "class",
+    "difficulty": 2,
+    "options": [
+      {
+        "key": "A",
+        "text": "根本保障"
+      },
+      {
+        "key": "B",
+        "text": "根本目的"
+      },
+      {
+        "key": "C",
+        "text": "根本动力"
+      },
+      {
+        "key": "D",
+        "text": "根本方法"
+      }
+    ],
+    "answer": [
+      "A"
+    ]
+  },
+  {
+    "id": "wuzhong-multi-001",
+    "section": "plenum",
+    "type": "multiple",
+    "stem": "“四个力”包括（ ）。",
+    "explanation": "四个力。",
+    "source": "class",
+    "difficulty": 2,
+    "options": [
+      {
+        "key": "A",
+        "text": "政治领导力"
+      },
+      {
+        "key": "B",
+        "text": "思想引领力"
+      },
+      {
+        "key": "C",
+        "text": "群众组织力"
+      },
+      {
+        "key": "D",
+        "text": "社会号召力"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ]
+  },
+  {
+    "id": "wuzhong-multi-002",
+    "section": "plenum",
+    "type": "multiple",
+    "stem": "“四个自我”包括（ ）。",
+    "explanation": "四个自我。",
+    "source": "class",
+    "difficulty": 2,
+    "options": [
+      {
+        "key": "A",
+        "text": "自我净化"
+      },
+      {
+        "key": "B",
+        "text": "自我完善"
+      },
+      {
+        "key": "C",
+        "text": "自我革新"
+      },
+      {
+        "key": "D",
+        "text": "自我提高"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ]
+  },
+  {
+    "id": "wuzhong-multi-003",
+    "section": "plenum",
+    "type": "multiple",
+    "stem": "下列属于全面从严治党七条原则的有（ ）。",
+    "explanation": "七条原则。",
+    "source": "class",
+    "difficulty": 2,
+    "options": [
+      {
+        "key": "A",
+        "text": "坚持服务使命任务"
+      },
+      {
+        "key": "B",
+        "text": "坚持以党的政治建设为统领"
+      },
+      {
+        "key": "C",
+        "text": "坚持全面从严、坚持问题导向"
+      },
+      {
+        "key": "D",
+        "text": "坚持守正创新、坚持以上率下、坚持依规治党"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ]
+  },
+  {
+    "id": "wuzhong-multi-004",
+    "section": "plenum",
+    "type": "multiple",
+    "stem": "全会部署的重点任务包括（ ）。",
+    "explanation": "九项重点任务的合并表述。",
+    "source": "class",
+    "difficulty": 2,
+    "options": [
+      {
+        "key": "A",
+        "text": "增强共产党人的党性，严格贯彻执行民主集中制"
+      },
+      {
+        "key": "B",
+        "text": "锻造堪当民族复兴重任的高素质干部队伍，建设上下贯通、执行有力的严密组织体系"
+      },
+      {
+        "key": "C",
+        "text": "驰而不息正风肃纪，一体推进不敢腐、不能腐、不想腐"
+      },
+      {
+        "key": "D",
+        "text": "坚持制度治党、依规治党，完善党和国家监督体系，压紧压实管党治党责任"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ]
+  },
+  {
+    "id": "wuzhong-short-001",
+    "section": "plenum",
+    "type": "short",
+    "stem": "简述党的二十届五中全会的基本情况和主题。",
+    "explanation": "按课堂讲义整理。",
+    "source": "class",
+    "difficulty": 2,
+    "referenceAnswer": "中国共产党第二十届中央委员会第五次全体会议于2026年10月26日至29日在北京举行。全会主题是持之以恒推进全面从严治党，审议通过《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》。",
+    "keyPoints": [
+      "2026年10月26日至29日",
+      "北京",
+      "持之以恒推进全面从严治党",
+      "若干重大问题的决定"
+    ]
+  },
+  {
+    "id": "wuzhong-short-002",
+    "section": "plenum",
+    "type": "short",
+    "stem": "怎样理解全面从严治党的重大意义？",
+    "explanation": "按课堂讲义整理。",
+    "source": "class",
+    "difficulty": 2,
+    "referenceAnswer": "全面从严治党关系党的先进性、纯洁性和长期执政能力。可以从三个层面理解：保持党的先进性纯洁性、巩固党的执政地位；巩固和发展全党团结统一、党心民心军心高度凝聚良好政治局面；实现党的历史使命、推动党和国家事业行稳致远。",
+    "keyPoints": [
+      "先进性纯洁性",
+      "执政地位",
+      "团结统一",
+      "历史使命",
+      "行稳致远"
+    ]
+  },
+  {
+    "id": "wuzhong-short-003",
+    "section": "plenum",
+    "type": "short",
+    "stem": "写出“四个力”“四个自我”和七条原则。",
+    "explanation": "按课堂讲义整理。",
+    "source": "class",
+    "difficulty": 2,
+    "referenceAnswer": "四个力：政治领导力、思想引领力、群众组织力、社会号召力。四个自我：自我净化、自我完善、自我革新、自我提高。七条原则：坚持服务使命任务、坚持以党的政治建设为统领、坚持全面从严、坚持问题导向、坚持守正创新、坚持以上率下、坚持依规治党。",
+    "keyPoints": [
+      "四个力",
+      "四个自我",
+      "七条原则"
+    ]
+  },
+  {
+    "id": "wuzhong-short-004",
+    "section": "plenum",
+    "type": "short",
+    "stem": "全面从严治党与自我革命是什么关系？",
+    "explanation": "按课堂讲义整理。",
+    "source": "class",
+    "difficulty": 2,
+    "referenceAnswer": "全面从严治党是新时代党的建设的重要战略部署，自我革命是党解决自身问题、保持先进性和纯洁性的重要方式。自我革命强调党主动发现问题、纠正错误；全面从严治党强调通过思想、组织、作风、纪律、制度等建设落实自我革命；全面从严治党需要坚持长期性、系统性和严格性；党员干部必须主动接受监督，严格遵守党章党规党纪。",
+    "keyPoints": [
+      "自我革命",
+      "全面从严治党",
+      "主动发现问题",
+      "长期性系统性严格性",
+      "接受监督"
+    ]
+  },
+  {
+    "id": "wuzhong-essay-001",
+    "section": "plenum",
+    "type": "essay",
+    "stem": "如何理解持之以恒推进全面从严治党？",
+    "explanation": "按课堂讲义整理。",
+    "source": "class",
+    "difficulty": 2,
+    "outline": [
+      "说明全会主题和通过的决定。",
+      "从保持先进性和纯洁性、巩固团结统一、完成历史使命三方面说明意义。",
+      "写出四个力、四个自我、七条原则、九项重点任务中的核心内容。",
+      "结合党员标准和自身实际，说明如何遵守纪律、接受监督。"
+    ],
+    "scoringPoints": [
+      "全会主题和决定",
+      "重大意义",
+      "四个力四个自我",
+      "七条原则",
+      "九项任务",
+      "结合自身实际"
+    ],
+    "referenceAnswer": "持之以恒推进全面从严治党，是党的二十届五中全会的主题。要把握全会通过的决定，理解全面从严治党关系党的先进性纯洁性和长期执政能力；落实四个力、四个自我和七条原则，完成九项重点任务；党员和入党积极分子要遵守党章党规党纪，主动接受监督，把全面从严治党要求落实到学习、工作和生活中。"
+  },
+  {
+    "id": "wuzhong-essay-002",
+    "section": "plenum",
+    "type": "essay",
+    "stem": "结合党的初心使命，谈谈为什么说全面从严治党是确保不忘初心、牢记使命的根本保障。",
+    "explanation": "按课堂讲义整理。",
+    "source": "class",
+    "difficulty": 2,
+    "outline": [
+      "写出党的初心使命和全面从严治党的重要性。",
+      "说明全面从严治党通过思想、组织、作风、纪律、制度建设保证党不变质、不变色、不变味。",
+      "结合党史和自身实际，说明如何坚守初心使命。"
+    ],
+    "scoringPoints": [
+      "初心使命",
+      "全面从严治党",
+      "思想组织作风纪律制度",
+      "结合党史",
+      "结合自身"
+    ],
+    "referenceAnswer": "党的初心使命是为中国人民谋幸福，为中华民族谋复兴。全面从严治党关系党的先进性、纯洁性和长期执政能力，通过思想、组织、作风、纪律、制度等建设解决党内突出问题，使党始终保持先进性和纯洁性，因而成为确保不忘初心、牢记使命的根本保障。"
+  }
+]
