@@ -1,3 +1,19 @@
+@font-face {
+  font-family: 'LXGW WenKai';
+  src: url('./assets/fonts/lxgw-wenkai-regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'LXGW WenKai';
+  src: url('./assets/fonts/lxgw-wenkai-medium.woff2') format('woff2');
+  font-weight: 500 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --red: #9e2a2b;
   --red-dark: #7a1f1f;
@@ -17,8 +33,8 @@
   --blue: #1f4e79;
   --shadow: 0 8px 28px rgba(72, 38, 18, 0.08);
   --radius: 14px;
-  --font: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', SimSun, serif;
-  --sans: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', system-ui, sans-serif;
+  --font: 'LXGW WenKai', 'Songti SC', SimSun, serif;
+  --sans: 'LXGW WenKai', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', system-ui, sans-serif;
 }
 
 * {
@@ -27,6 +43,8 @@
 
 html {
   scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 body {
@@ -441,6 +459,11 @@ h3 {
 }
 
 .section-badge {
+  display: inline-flex;
+  align-items: center;
+  flex: 0 0 auto;
+  white-space: nowrap;
+  line-height: 1.25;
   color: #fff;
   border-radius: 6px;
   padding: 2px 9px;
@@ -454,6 +477,8 @@ h3 {
   border-radius: 6px;
   padding: 2px 9px;
   font-size: 12px;
+  flex: 0 0 auto;
+  white-space: nowrap;
 }
 
 .source-label {
@@ -837,6 +862,7 @@ h3 {
 .knowledge-card summary::after {
   content: '＋';
   margin-left: auto;
+  flex: 0 0 auto;
   color: var(--muted);
   font-weight: 400;
 }
@@ -846,8 +872,11 @@ h3 {
 }
 
 .knowledge-title {
+  flex: 1;
+  min-width: 0;
   font-family: var(--font);
   font-size: 16px;
+  overflow-wrap: anywhere;
 }
 
 .knowledge-content {
@@ -887,7 +916,7 @@ h3 {
   background: #faf5ef;
   border-left: 3px solid var(--red);
   border-radius: 0 8px 8px 0;
-  font-family: 'KaiTi', 'STKaiti', var(--font);
+  font-family: var(--font);
 }
 
 .knowledge-content table {
@@ -1576,5 +1605,261 @@ h3 {
   .fill-input-row {
     grid-template-columns: 3.6em minmax(0, 1fr);
     gap: 8px;
+  }
+}
+
+/* ---------- LXGW WenKai mobile scale ---------- */
+@media (max-width: 720px) {
+  .brand-mark {
+    width: 32px;
+    height: 32px;
+    font-size: 18px;
+  }
+
+  .brand h1 {
+    font-size: 15.5px;
+  }
+
+  .brand p {
+    font-size: 10px;
+  }
+
+  .tab {
+    font-size: 12px;
+    padding: 7px 9px;
+  }
+
+  .filter-mobile-toggle {
+    font-size: 12px;
+    padding: 9px 12px;
+  }
+
+  .filter-heading {
+    font-size: 11.5px;
+  }
+
+  .section-check {
+    font-size: 12px;
+    padding: 4px 7px;
+  }
+
+  .type-chip {
+    font-size: 11.5px;
+    padding: 4px 8px;
+  }
+
+  .mobile-mode-select select,
+  .mobile-settings summary,
+  .btn.small-btn {
+    font-size: 12px;
+  }
+
+  .mobile-settings summary {
+    padding: 8px 0;
+  }
+
+  .section-badge,
+  .type-badge {
+    font-size: 10.5px;
+    padding: 2px 6px;
+  }
+
+  .source-label {
+    font-size: 10.5px;
+  }
+
+  .favorite-btn {
+    font-size: 10.5px;
+  }
+
+  .question-stem,
+  .fill-stem {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .question-stem {
+    margin-bottom: 12px;
+  }
+
+  .fill-inputs .blank-input {
+    font-size: 14px;
+    padding: 8px 10px;
+  }
+
+  .fill-input-label {
+    font-size: 11.5px;
+  }
+
+  .option {
+    padding: 8px 9px;
+  }
+
+  .option-text {
+    font-size: 13.5px;
+    line-height: 1.55;
+  }
+
+  .option-key {
+    font-size: 13px;
+  }
+
+  .answer-textarea {
+    font-size: 14px;
+    line-height: 1.65;
+    padding: 9px 10px;
+  }
+
+  .btn {
+    font-size: 12.5px;
+    padding: 7px 12px;
+  }
+
+  .btn.small {
+    font-size: 11px;
+    padding: 4px 8px;
+  }
+
+  .feedback {
+    font-size: 12.5px;
+    padding: 10px 11px;
+  }
+
+  .feedback-title {
+    font-size: 13px;
+  }
+
+  .reference-answer {
+    font-size: 13.5px;
+    line-height: 1.7;
+    padding: 7px 10px;
+  }
+
+  .explanation {
+    font-size: 11.5px;
+  }
+
+  .keypoints-title {
+    font-size: 11.5px;
+  }
+
+  .keypoint {
+    font-size: 11px;
+    padding: 1px 7px;
+  }
+
+  .outline-list {
+    font-size: 13px;
+  }
+
+  .progress-row {
+    font-size: 11.5px;
+  }
+
+  .seen-tag {
+    font-size: 10.5px;
+  }
+
+  .knowledge-card {
+    padding: 0 11px;
+  }
+
+  .knowledge-card summary {
+    padding: 10px 0;
+    gap: 7px;
+  }
+
+  .knowledge-title {
+    font-size: 14px;
+    line-height: 1.45;
+  }
+
+  .knowledge-content {
+    font-size: 13.5px;
+    line-height: 1.72;
+    padding: 10px 0 14px;
+  }
+
+  .knowledge-content h1,
+  .knowledge-content h2,
+  .knowledge-content h3,
+  .knowledge-content h4 {
+    font-size: 14.5px;
+  }
+
+  .knowledge-content blockquote {
+    font-size: 13.5px;
+    line-height: 1.7;
+    padding: 8px 11px;
+  }
+
+  .knowledge-content th,
+  .knowledge-content td {
+    font-size: 12px;
+    padding: 5px 6px;
+  }
+
+  .exam-tip {
+    font-size: 11.5px;
+    padding: 5px 8px;
+  }
+
+  .search-input {
+    font-size: 12.5px;
+    padding: 7px 10px;
+  }
+
+  .hint {
+    font-size: 11.5px;
+  }
+
+  .wrong-stem {
+    font-size: 13.5px;
+  }
+
+  .wrong-item {
+    padding: 10px 12px;
+  }
+
+  .stat-card {
+    padding: 12px 8px;
+  }
+
+  .stat-number {
+    font-size: 24px;
+  }
+
+  .stat-label {
+    font-size: 11.5px;
+  }
+
+  .stats-view h3 {
+    font-size: 15px;
+  }
+
+  .stats-table {
+    font-size: 11.5px;
+  }
+
+  .stats-table th,
+  .stats-table td {
+    padding: 5px 4px;
+  }
+
+  .about-view p,
+  .about-view li {
+    font-size: 12.5px;
+  }
+
+  .about-view h3 {
+    font-size: 14.5px;
+  }
+
+  .empty-state h2 {
+    font-size: 17px;
+  }
+
+  .empty-state p {
+    font-size: 12.5px;
   }
 }

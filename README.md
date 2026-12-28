@@ -75,7 +75,9 @@ XAUAT-PartyQuiz/
         session.ts             过滤、抽题、统计
         storage.ts             localStorage 读写与容错
       components/              题目、知识点、错题本、统计等组件
+      assets/fonts/            霞鹜文楷子集（woff2）和 OFL 许可
       styles.css
+    scripts/subset-font.py     重新生成字体子集
   print/                       打印版 md / docx / pdf
   release/                     构建好的单文件网页
   docs/                        题库来源和筛选说明
@@ -111,6 +113,20 @@ XAUAT-PartyQuiz/
 ### 修改题目
 
 直接编辑 `app/src/data/questions.json` 或 `knowledge.json`，然后重新 `npm run build` 并更新 `release/党课刷题.html`。题型和板块 id 要和 `types.ts` 中保持一致。
+
+## 字体
+
+网页字体是[霞鹜文楷 LXGW WenKai](https://github.com/lxgw/LxgwWenKai) v1.530，采用 SIL Open Font License 1.1，许可全文在 `app/src/assets/fonts/OFL.txt`。
+
+为了保持单文件离线可用，只把当前界面和题库用到的字符打成两个 WOFF2 子集（Regular 和 Medium）内嵌进 HTML。如果新增题目或界面文字里出现了新的汉字，重新生成子集：
+
+```bash
+pip install fonttools brotli
+python app/scripts/subset-font.py   --regular /path/to/LXGWWenKai-Regular.ttf   --medium /path/to/LXGWWenKai-Medium.ttf
+npm --prefix app run build
+```
+
+字体源文件可从 LXGW WenKai 的 GitHub Releases 下载，不放进仓库。
 
 ## 说明
 
