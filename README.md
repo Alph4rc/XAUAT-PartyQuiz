@@ -43,6 +43,19 @@ npm run build      # 打包单文件到 app/dist/index.html
 
 打包后把 `app/dist/index.html` 复制为 `release/党课刷题.html`。
 
+## 部署到 GitHub Pages
+
+仓库自带 `.github/workflows/deploy-pages.yml`，**只能在 Actions 页面手动触发**。它会跑类型检查、单元测试、构建单文件网页，然后把 `app/dist` 发布到 GitHub Pages。
+
+第一次使用：
+
+1. 在 GitHub 新建空仓库（建议 Public）。
+2. 本地推送：`git remote add origin https://github.com/<用户名>/<仓库名>.git`，然后 `git push -u origin main`。
+3. 仓库 **Settings → Pages → Build and deployment → Source** 选 **GitHub Actions**。
+4. 仓库 **Actions → Deploy quiz to GitHub Pages → Run workflow** 手动运行。
+
+之后每次更新推送代码，再手动运行一次工作流即可。详细步骤和常见问题见 [`docs/GitHub Pages 部署.md`](docs/GitHub%20Pages%20部署.md)。
+
 ## 目录结构
 
 ```
